@@ -1,0 +1,45 @@
+.dt-buttons {
+  button,
+  a {
+    display: inline-block;
+    @include appearance(none);
+    background-color: white;
+    border: 1px solid #3c8dbc;
+    border-radius: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s linear;
+    color: black;
+    margin-bottom: 20px;
+
+    &:hover {
+      border: 1px solid white;
+      background-color: #3c8dbc;
+      color: white;
+    }
+
+    &.buttons-csv:before {
+      content: "\f019";
+      font-family: $font-awesome;
+      margin-right: 10px;
+    }
+  }
+}
+
+.dataTables_length {
+  margin-top: 10px;
+}
+
+.dataTables_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+table.dataTable {
+  margin-bottom: 30px;
+}
+
+.dataTables_paginate.paging_simple_numbers {
+  margin-left: auto;
+  margin-right: auto;
+}

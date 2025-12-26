@@ -1,0 +1,59 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <GenerateDocumentationFile>False</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Models\ServicePacks\**" />
+    <Compile Remove="Repositories\HangFire\**" />
+    <EmbeddedResource Remove="Models\ServicePacks\**" />
+    <EmbeddedResource Remove="Repositories\HangFire\**" />
+    <None Remove="Models\ServicePacks\**" />
+    <None Remove="Repositories\HangFire\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Migrations\20240103030523_update-database-21.cs" />
+    <Compile Remove="Migrations\20240103030523_update-database-21.Designer.cs" />
+    <Compile Remove="Migrations\20240520071528_add-ServicePackEndows-Table.cs" />
+    <Compile Remove="Migrations\20240520071528_add-ServicePackEndows-Table.Designer.cs" />
+    <Compile Remove="Migrations\20240521065913_update-table-promotions.cs" />
+    <Compile Remove="Migrations\20240521065913_update-table-promotions.Designer.cs" />
+    <Compile Remove="Models\PromoBulkSaleProductPackDetail.cs" />
+    <Compile Remove="Models\PromoConditionBulkSale.cs" />
+    <Compile Remove="Models\PromoConditionBulkSaleSetting.cs" />
+    <Compile Remove="Repositories\PromoBulkSaleProductPackDetailRepository.cs" />
+    <Compile Remove="Repositories\PromoConditionBulkSaleRepository.cs" />
+    <Compile Remove="Repositories\PromoConditionBulkSaleSettingRepository.cs" />
+    <Compile Remove="SeedData\DataSeeder.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Audit.EntityFramework.Identity.Core" Version="25.0.7" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
+    <PackageReference Include="EFCore.BulkExtensions" Version="6.8.1" />
+    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="6.1.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.2.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="6.0.32" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.32" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.32" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="6.0.27">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="MongoDB.Driver" Version="2.26.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="EqualityComparer\" />
+    <Folder Include="Migrations\" />
+    <Folder Include="SeedData\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UniversityManagement.Common\UniversityManagement.Common.csproj" />
+  </ItemGroup>
+
+</Project>

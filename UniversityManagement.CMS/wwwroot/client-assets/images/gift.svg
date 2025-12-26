@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20px" height="20px" viewBox="0 0 20 20" version="1.1">
+<g id="surface1">
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(53.333333%,53.333333%,53.333333%);stroke-opacity:1;stroke-miterlimit:4;" d="M 20.001562 12 L 20.001562 21.998437 L 3.998437 21.998437 L 3.998437 12 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(53.333333%,53.333333%,53.333333%);stroke-opacity:1;stroke-miterlimit:4;" d="M 21.998437 6.998437 L 2.001562 6.998437 L 2.001562 12 L 21.998437 12 Z M 21.998437 6.998437 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(53.333333%,53.333333%,53.333333%);stroke-opacity:1;stroke-miterlimit:4;" d="M 12 21.998437 L 12 6.998437 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(53.333333%,53.333333%,53.333333%);stroke-opacity:1;stroke-miterlimit:4;" d="M 12 6.998437 L 7.5 6.998437 C 6.839062 6.998437 6.201562 6.735937 5.732812 6.267187 C 5.264062 5.798437 5.001562 5.160938 5.001562 4.5 C 5.001562 3.839062 5.264062 3.201563 5.732812 2.732813 C 6.201562 2.264063 6.839062 2.001562 7.5 2.001562 C 11.001563 2.001562 12 6.998437 12 6.998437 Z M 12 6.998437 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(53.333333%,53.333333%,53.333333%);stroke-opacity:1;stroke-miterlimit:4;" d="M 12 6.998437 L 16.5 6.998437 C 17.160937 6.998437 17.798437 6.735937 18.267187 6.267187 C 18.735937 5.798437 18.998437 5.160938 18.998437 4.5 C 18.998437 3.839062 18.735937 3.201563 18.267187 2.732813 C 17.798437 2.264063 17.160937 2.001562 16.5 2.001562 C 12.998437 2.001562 12 6.998437 12 6.998437 Z M 12 6.998437 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+</g>
+</svg>

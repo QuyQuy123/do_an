@@ -1,0 +1,70 @@
+﻿@model Viettin.CBH.Models.DTOs.Admin.EnableAuthenticatorModel
+@{
+    ViewData["Title"] = "Bật trình xác thực";
+    Layout = "_AdminLayout";
+}
+<section class="myAccount">
+    <div class="content">
+        <div class="container-fluid pt-3">
+        <h4>Bạn cần thực hiện bật xác thực 2 lớp trước khi xử dụng</h4>
+        <div>
+            <p>Để sử dụng ứng dụng xác thực, hãy thực hiện theo các bước sau:</p>
+            <ol class="list">
+                <li>
+                    <p>
+                        Tải xuống ứng dụng xác thực hai yếu tố như Microsoft Authenticator cho
+                        <a href="https://go.microsoft.com/fwlink/?Linkid=825071">Windows Phone</a>,
+                        <a href="https://go.microsoft.com/fwlink/?Linkid=825072">Android</a> và
+                        <a href="https://go.microsoft.com/fwlink/?Linkid=825073">iOS</a> hoặc
+                        Google Authenticator cho
+                        <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&amp;hl=en">Android</a> và
+                        <a href="https://itunes.apple.com/us/app/google-authenticator/id388497605?mt=8">iOS</a>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quét mã QR hoặc nhập khóa này <kbd>@Model.SharedKey</kbd> vào ứng dụng xác thực hai yếu tố của bạn. Khoảng cách và cách viết hoa không quan trọng.
+                    </p>
+                    <div class="alert alert-info"> Để kích hoạt tạo mã QR, vui lòng đọc<a href="https://go.microsoft.com/fwlink/?Linkid=852423">
+    tài liệu
+</a>.
+                    </div>
+                    <div id="qrCode" class="pb-3"></div>
+                    @* <div id="qrCodeData" data-url="@Model.AuthenticatorUri"></div> *@
+                </li>
+                <li>
+                    <p>
+                        Khi bạn đã quét mã QR hoặc nhập khóa ở trên, ứng dụng xác thực hai yếu tố sẽ cung cấp cho bạn
+                        với một mã duy nhất. Nhập mã vào ô xác nhận bên dưới.
+                    </p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <form method="post">
+                                <div class="form-group">
+                                    <label asp-for="Code" class="control-label">Mã xác nhận </label>
+                                    <input asp-for="Code" class="form-control" autocomplete="off" />
+                                    <span asp-validation-for="Code" class="text-danger"></span>
+                                </div>
+                                <button type="submit" class="btn btn-action btn-default">Xác nhận</button>
+                                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                            </form>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+        </div>
+        </div>
+    </section>
+      @*   @section Scripts {
+
+            <script src="~/lib/qrcodejs/qrcode.js"></script>
+            <script type="text/javascript">
+        new QRCode(document.getElementById("qrCode"),
+            {
+                text: "@Html.Raw(Model.AuthenticatorUri)",
+                width: 200,
+                height: 200
+            });
+            </script>
+        } *@

@@ -1,0 +1,48 @@
+﻿@model Viettin.CBH.Models.DTOs.Admin.LoginWithRecoveryCodeViewModel
+@{
+    ViewData["Title"] = "Xác minh mã khôi phục";
+    Layout = "_AdminLoginLayout";
+}
+<section class="login">
+    <div class="login__Wrapper">
+        <div class="container-fluid">
+            <h2>@ViewData["Title"]</h2>
+            <hr />
+            <p>
+                Bạn đã yêu cầu đăng nhập bằng mã khôi phục. Thông tin đăng nhập này sẽ không được ghi nhớ cho đến khi bạn cung cấp
+                mã ứng dụng xác thực khi đăng nhập hoặc tắt 2FA và đăng nhập lại.
+            </p>
+            <div class="">
+                <div class="">
+                    <form method="post">
+                        <div asp-validation-summary="All" class="text-danger"></div>
+                        <div class="form-group">
+                            <label asp-for="RecoveryCode"></label>
+                            <input asp-for="RecoveryCode" class="form-control" autocomplete="off" />
+                            @* <span asp-validation-for="RecoveryCode" class="text-danger"></span> *@
+                            <div class="error invalid-backend"><span>@ViewData["Message"]</span></div>
+                        </div>
+                        <div class="tn-part btns-wrapper-center">
+                            <button type="submit" class="btn btn-action btn-primary">Đăng nhập</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    $(document).ready(function () {
+        if (@ViewData["Message"]?.ToString().Length > 0) {
+            toastr.options.positionClass = "toast-top-center";
+            toastr.options.timeOut = 5000;
+            toastr.success("@ViewData["Message"]");
+        }
+        if (@ViewData["ErrorMessage"]?.ToString().Length > 0) {
+            toastr.options.positionClass = "toast-top-center";
+            toastr.options.timeOut = 5000;
+            toastr.error("@ViewData["ErrorMessage"]");
+        }
+    });
+</script>

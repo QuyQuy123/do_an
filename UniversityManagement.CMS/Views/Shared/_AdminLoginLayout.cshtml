@@ -1,0 +1,17 @@
+﻿<head>
+    <link href="~/assets/css/app.bundle.css.gz" rel="stylesheet">
+    <title>@ViewData["Title"] - Bảo hiểm Điện Tử</title>
+</head>
+<title>@ViewData["Title"] - InsurancePortal</title>
+<meta name="description" content="home page">
+<meta name="keywords" content="home, page">
+<meta name="author" content="">
+
+<body class="hold-transition login-page">
+    <div class="login-box">
+        <div class="login-logo"><a href="~/../../index2.html"><strong>Bảo hiểm Việt</strong></a></div>
+        <!-- /.login-logo-->
+        @RenderBody()
+    </div>
+    @RenderSection("Scripts", required: false)
+</body>

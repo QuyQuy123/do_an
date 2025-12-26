@@ -1,0 +1,26 @@
+﻿@using Viettin.CBH.Services.Services;
+@inject IUserService userService
+
+@if (User.Identity.IsAuthenticated)
+{
+    @* var user = await userService.GetUserByName(User.Identity.Name); *@
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light" id="VTHeader">
+        <!-- Left navbar links-->
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" data-widget="pushmenu" href="#"><em class="fas fa-bars"></em></a></li>
+        </ul>
+        <!-- Right navbar links-->
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item d-flex align-items-sm-center">
+                <div class="user-panel mt-2 pb-2 mb-2 d-flex"><a asp-action="Logout" asp-controller="Admin">Đăng xuất</a><span style="margin-left: 10px">|</span></div>
+            </li>
+            <!-- Messages Dropdown Menu-->
+            <li class="nav-item">
+                <div class="user-panel mt-2 pb-2 mb-2 d-flex">
+                    <div class="image"> <a asp-controller="AccountManager" asp-action="Index"><img class="img-circle elevation-2" src="https://www.w3schools.com/bootstrap4/img_avatar3.png" alt="User Image"></a></div>
+                    @* <div class="info"><a class="d-block" asp-controller="AccountManager" asp-action="Index">@user?.FullName</a></div> *@
+                </div>
+            </li>
+        </ul>
+    </nav>
+}

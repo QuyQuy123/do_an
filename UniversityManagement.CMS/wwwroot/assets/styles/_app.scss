@@ -1,0 +1,36 @@
+/*
+  EN font
+*/
+@import "./base/_functions";
+@import "./base/_multi-lang-using";
+@import "./base/_fonts";
+@import "./base/_datatables";
+@import "./base/mixins";
+// @import "./../../../adminLTE/scss/AdminLTE.scss";
+// @import "http://code.jquery.com/ui/1.11.2/themes/cupertino/jquery-ui.css";
+// @import "https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css";
+
+@import "./../../../adminLTE/css/adminlte.min.css";
+@import "./base/summernote-bs4.css";
+@import "chart.js/dist/Chart.min.css";
+
+// Components - DO NOT IMPORT COMPONENTS HERE, IMPORT YOUR COMPONENTS INTO ./base/_components.scss
+@import "./base/_components";
+
+
+// Layout
+@import "../../views/components/login/login.scss";
+@import "../../views/components/side-bar/side-bar.scss";
+
+
+
+@import "../../views/components/article/categories-list.scss";
+@import "../../views/components/compensation/compensation.scss";
+@import '../../views/components/campaign/campaign-create.scss';
+@import '../../views/components/campaign/campaign-list.scss';
+@import "../../views/components/rule/rule-group-set.scss";
+@import '../../views/components/properties/properties-list.scss';
+@import '../../views/components/properties/properties-create.scss';
+@import '../../views/components/product/product-create.scss';
+@import '../../views/components/product/product-list.scss';
+@import '../../views/components/partner/partner-list.scss';

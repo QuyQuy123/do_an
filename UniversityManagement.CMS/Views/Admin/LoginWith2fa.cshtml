@@ -1,0 +1,56 @@
+﻿@model Viettin.CBH.Models.DTOs.Admin.LoginWith2faModel
+@{
+    ViewData["Title"] = "Xác thực hai yếu tố";
+    Layout = "_AdminLoginLayout";
+}
+<section class="login">
+    <div class="login__Wrapper">
+        <div class="container-fluid">
+            <h2>@ViewData["Title"]</h2>
+            <hr />
+            <p>Thông tin đăng nhập của bạn được bảo vệ bằng ứng dụng xác thực. Nhập mã xác thực của bạn bên dưới.</p>
+            <div>
+                <div>
+                    <form method="post" asp-route-returnUrl="@ViewData["ReturnUrl"]">
+                        <input asp-for="@ViewData["RememberMe"]" type="hidden" />
+                       @*  <div asp-validation-summary="All" style="color:red;" class="text-danger"></div> *@
+                        <div class="error invalid-backend"><span>@ViewData["Message"]</span></div>
+                        <div class="form-group">
+                            <label asp-for="TwoFactorCode"></label>
+                            <input asp-for="TwoFactorCode" class="form-control" autocomplete="off" />
+                        </div>
+                        <div class="form-group">
+                            <div class="checkbox">
+                                <label asp-for="RememberMachine">
+                                    <input asp-for="RememberMachine" />
+                                    @Html.DisplayNameFor(m => m.RememberMachine)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="tn-part btns-wrapper-center">
+                            <button type="submit" class="btn btn-action btn-primary">Đăng nhập</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <p>
+                Không có quyền truy cập vào thiết bị xác thực của bạn? Bạn có thể
+                <a asp-action="LoginWithRecoveryCode" asp-route-returnUrl="@ViewData["ReturnUrl"]">đăng nhập bằng mã khôi phục</a>.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<script>
+    $(document).ready(function () {
+        if (@ViewData["Message"]?.ToString().Length > 0) {
+            toastr.options.positionClass = "toast-top-center";
+            toastr.options.timeOut = 5000;
+            toastr.error("@ViewData["Message"]");
+        }
+    });
+</script>

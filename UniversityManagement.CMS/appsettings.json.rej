@@ -1,0 +1,11 @@
+diff a/InsurancePortal/appsettings.json b/InsurancePortal/appsettings.json	(rejected hunks)
+@@ -8,7 +8,8 @@
+   },
+   "AllowedHosts": "*",
+   "ConnectionStrings": {
+-    "InsurancePortalDbContext": "Data Source=10.1.0.104\\SQLSERVER2016,1433;Initial Catalog=InsurancePortal_UAT;User ID=sa;Password=abc@123"
++    //"InsurancePortalDbContext": "Data Source=10.1.0.104\\SQLSERVER2016,1433;Initial Catalog=InsurancePortal_UAT;User ID=sa;Password=abc@123"
++    "InsurancePortalDbContext": "Data Source=HUNGNM;Initial Catalog=CBH2;User ID=sa;Password=123"
+   },
+   "EmailConfig": {
+     "EmailFrom": "hung2k.com@gmail.com",

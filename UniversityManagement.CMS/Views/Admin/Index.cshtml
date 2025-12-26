@@ -1,0 +1,164 @@
+﻿@using Viettin.CBH.Common
+@using Viettin.CBH.Models.Resources
+@using Viettin.CBH.Services.Services;
+@inject IUserService userService
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="dashboard">
+    <div class="card-group">
+        <div class="col-12">
+           @*  @if (await userService.IsInClaimAuthAsync(PermissionClaims.ProductClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Product" asp-action="Index">@Common.Product</a>
+                </div>
+            } *@
+          @*   @if (await userService.IsInClaimAuthAsync(PermissionClaims.AttributeClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Attribute" asp-action="Index">@Common.Attribute</a>
+                </div>
+            } *@
+          @*   @if (await userService.IsInClaimAuthAsync(PermissionClaims.PartnerClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ProductProvider" asp-action="Index">Đối tác</a>
+                </div>
+            }
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.RoleClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Role" asp-action="Index">@Common.RoleClaim</a>
+                </div>
+            }
+            @if ((await userService.IsInClaimAuthAsync(PermissionClaims.CustomerClaims.List, User.Identity.Name)) || (await userService.IsInClaimAuthAsync(PermissionClaims.CSKHClaims.Index, User.Identity.Name)))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Customer" asp-action="Index">@Common.Customer</a>
+                </div>
+            } *@
+            @*@if (await userService.IsInClaimAuthAsync(PermissionClaims.UserManager, User.Identity.Name))
+                {
+                <div class="col-3 text-sm-center float-left mb-4">
+                <a class="btn btn-secondary" asp-controller="User" asp-action="Index">@Common.UserList</a>
+                </div>
+                }*@
+          @*   @if ((await userService.IsInClaimAuthAsync(PermissionClaims.ContractClaims.List, User.Identity.Name)) || (await userService.IsInClaimAuthAsync(PermissionClaims.CSKHClaims.Index, User.Identity.Name)))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Policy" asp-action="Index">Hợp đồng</a>
+                </div>
+            }
+            @if (User.Claims.Any(x => x.Value == PermissionClaims.ArticleCategoryClaims.List))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ArticleCategory" asp-action="Index">Tin bài</a>
+                </div>
+            } *@
+            @*@if (User.Claims.Any(x => x.Value == PermissionClaims.CampaignList))
+                {
+                <div class="col-3 text-sm-center float-left mb-4">
+                <a class="btn btn-secondary" asp-controller="Campaign" asp-action="Index">@Common.Campaign</a>
+                </div>
+                }*@
+         @*    @if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.IndemnityIndex))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="IndemnityRequest" asp-action="Index">Bồi thường</a>
+                </div>
+            }
+            @if (User.Claims.Any(x => x.Value == PermissionClaims.ForControlClaims.ReportExport))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ForControl" asp-action="ReportDetailPartner">Đối soát</a>
+                </div>
+            } *@
+@*             @if (User.Claims.Any(x => x.Value == PermissionClaims.ForControlClaims.HistoryTransactionList || x.Value == PermissionClaims.CSKHClaims.Index))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="TransactionHistory" asp-action="Index">Lịch sử giao dịch</a>
+                </div>
+            }
+            @if (User.Claims.Any(x => x.Value == PermissionClaims.OrderPendingClaims.List))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Order" asp-action="Index">Đơn hàng chờ thanh toán</a>
+                </div>
+            } *@
+@*             @if (User.Claims.Any(x => x.Value == PermissionClaims.RateChargeClaims.List))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="RateCharge" asp-action="Index">Tỷ lệ phí VDS & Việt Tín</a>
+                </div>
+            } *@
+          @*   @if (await userService.IsInClaimAuthAsync(PermissionClaims.FAQClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="FAQ" asp-action="Index">FAQs</a>
+                </div>
+            }
+
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.BannerClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Banner" asp-action="Index">Quản lý Banner</a>
+                </div>
+            }
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.ProductOrderClaims.SortHomeProducts, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ConfigOrder" asp-action="Home">Sản phẩm nổi bật</a>
+                </div>
+            }
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.ProductCategoryClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ProductCategory" asp-action="Index">Nhóm sản phẩm</a>
+                </div>
+            } *@
+         @*    @if (await userService.IsInClaimAuthAsync(PermissionClaims.SiteConfigClaims.SiteConfigIndex, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="SiteConfig" asp-action="Index">Cấu hình website</a>
+                </div>
+            } *@
+           @*  @if (await userService.IsInClaimAuthAsync(PermissionClaims.PromoClaims.Index, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Promotion" asp-action="Index">Khuyến mãi</a>
+                </div>
+            }
+ *@
+@*             @if (await userService.IsInClaimAuthAsync(PermissionClaims.ReferralClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="Referral" asp-action="Index">Hoa hồng</a>
+                </div>
+            }
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.ShortLinkClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="ShortLinkConfig" asp-action="Index">Đường dẫn</a>
+            </div>
+            }
+            @if (await userService.IsInClaimAuthAsync(PermissionClaims.BlackListClaims.List, User.Identity.Name))
+            {
+                <div class="col-3 text-sm-center float-left mb-4">
+                    <a class="btn btn-secondary" asp-controller="BlackListBundle" asp-action="Index">Blacklist</a>
+            </div>
+            } *@
+
+            @*<div class="col-3 text-sm-center float-left mb-4">
+                <a class="btn btn-secondary" asp-controller="Referral" asp-action="ReportReferralIndex">Báo cáo hoa hồng</a>
+                </div>*@
+
+            @*<div class="col-3 text-sm-center float-left mb-4">
+                <a class="btn btn-secondary" asp-controller="Test" asp-action="AutoExtend">Tự động gia hạn @TempData["AutoExtendMessage"]</a>
+                </div>*@
+
+        </div>
+    </div>
+</div>

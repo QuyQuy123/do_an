@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Tạo mã khôi phục xác thực hai yếu tố (2FA)";
+    Layout = "_AdminLayout";
+}
+<section class="myAccount">
+    <div class="content">
+        <div class="container-fluid">
+        <h2>@ViewData["Title"]</h2>
+
+        <div class="alert alert-warning" role="alert">
+            <p>
+                <span class="glyphicon glyphicon-warning-sign"></span>
+                <strong>Hành động này tạo mã khôi phục mới.</strong>
+            </p>
+            <p>
+                Nếu bạn bị mất thiết bị và không có mã khôi phục, bạn sẽ mất quyền truy cập vào tài khoản của mình.
+            </p>
+            <p>
+                Việc tạo mã khôi phục mới không thay đổi các khóa được sử dụng trong ứng dụng xác thực. Nếu bạn muốn thay đổi chìa khóa
+                được sử dụng trong một ứng dụng xác thực mà bạn nên <a asp-action="ResetAuthenticator">đặt lại khóa xác thực của bạn.</a>
+            </p>
+        </div>
+
+        <div>
+            <form asp-action="GenerateRecoveryCodes" method="post" class="form-group">
+                <button class="btn btn-action btn-danger" type="submit">Tạo mã khôi phục</button>
+            </form>
+        </div>
+    </div>
+    </div>
+</section>
+<script>
+    $(document).ready(function () {
+        if (@ViewData["Message"]?.ToString().Length > 0) {
+            toastr.options.positionClass = "toast-top-center";
+            toastr.options.timeOut = 5000;
+            toastr.success("@ViewData["Message"]");
+        }
+        if (@ViewData["ErrorMessage"]?.ToString().Length > 0) {
+            toastr.options.positionClass = "toast-top-center";
+            toastr.options.timeOut = 5000;
+            toastr.error("@ViewData["ErrorMessage"]");
+        }
+    });
+</script>

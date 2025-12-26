@@ -1,0 +1,192 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <UserSecretsId>a32a15d1-e600-4ed6-b4ac-e269df01d4e4</UserSecretsId>
+	  <!--<PublishSingleFile>true</PublishSingleFile>-->
+	  <SelfContained>true</SelfContained>
+	  <!--<RuntimeIdentifier>win-x64</RuntimeIdentifier>-->
+    <RootNamespace>UniversityManagement</RootNamespace>
+    <AssemblyName>UniversityManagement</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>$(DefineConstants)TRACE</DefineConstants>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1605</WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DefineConstants>$(DefineConstants)TRACE</DefineConstants>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1605</WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'UniversityManagement' " />
+  <ItemGroup>
+    <Compile Remove="ApiControllers\**" />
+    <Compile Remove="Attributes\**" />
+    <Compile Remove="bin\**" />
+    <Compile Remove="Controllers\**" />
+    <Compile Remove="FileUploads\**" />
+    <Compile Remove="Models\**" />
+    <Compile Remove="Views\**" />
+    <Compile Remove="wwwroot\files\Temp\**" />
+    <Compile Remove="wwwroot\frontend\**" />
+    <Content Remove="ApiControllers\**" />
+    <Content Remove="Attributes\**" />
+    <Content Remove="bin\**" />
+    <Content Remove="Controllers\**" />
+    <Content Remove="FileUploads\**" />
+    <Content Remove="Models\**" />
+    <Content Remove="Views\**" />
+    <Content Remove="wwwroot\files\Temp\**" />
+    <Content Remove="wwwroot\frontend\**" />
+    <EmbeddedResource Remove="ApiControllers\**" />
+    <EmbeddedResource Remove="Attributes\**" />
+    <EmbeddedResource Remove="bin\**" />
+    <EmbeddedResource Remove="Controllers\**" />
+    <EmbeddedResource Remove="FileUploads\**" />
+    <EmbeddedResource Remove="Models\**" />
+    <EmbeddedResource Remove="Views\**" />
+    <EmbeddedResource Remove="wwwroot\files\Temp\**" />
+    <EmbeddedResource Remove="wwwroot\frontend\**" />
+    <None Remove="ApiControllers\**" />
+    <None Remove="Attributes\**" />
+    <None Remove="bin\**" />
+    <None Remove="Controllers\**" />
+    <None Remove="FileUploads\**" />
+    <None Remove="Models\**" />
+    <None Remove="Views\**" />
+    <None Remove="wwwroot\files\Temp\**" />
+    <None Remove="wwwroot\frontend\**" />
+    <TypeScriptCompile Remove="Attributes\**" />
+    <TypeScriptCompile Remove="bin\**" />
+    <TypeScriptCompile Remove="FileUploads\**" />
+    <TypeScriptCompile Remove="Models\**" />
+    <TypeScriptCompile Remove="wwwroot\files\Temp\**" />
+    <TypeScriptCompile Remove="wwwroot\frontend\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Job\HangfireJob.cs" />
+    <Compile Remove="Start\HangfireJobScheduler.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UniversityManagement.Core\UniversityManagement.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\assets\fonts\icomoon\icomoon.svg" />
+    <None Include="wwwroot\assets\images\arrow-down.svg" />
+    <None Include="wwwroot\assets\images\arrow-right.svg" />
+    <None Include="wwwroot\assets\images\arrow.svg" />
+    <None Include="wwwroot\assets\images\autocomplete-location_2.svg" />
+    <None Include="wwwroot\assets\images\autocomplete-station_2.svg" />
+    <None Include="wwwroot\assets\images\autocomplete-train_2.svg" />
+    <None Include="wwwroot\assets\images\car.svg" />
+    <None Include="wwwroot\assets\images\chat.svg" />
+    <None Include="wwwroot\assets\images\check.svg" />
+    <None Include="wwwroot\assets\images\clock.svg" />
+    <None Include="wwwroot\assets\images\close.svg" />
+    <None Include="wwwroot\assets\images\comingsoon.svg" />
+    <None Include="wwwroot\assets\images\elevator.svg" />
+    <None Include="wwwroot\assets\images\email.svg" />
+    <None Include="wwwroot\assets\images\facebook.svg" />
+    <None Include="wwwroot\assets\images\filter.svg" />
+    <None Include="wwwroot\assets\images\floorplan.svg" />
+    <None Include="wwwroot\assets\images\hamburger.svg" />
+    <None Include="wwwroot\assets\images\handicap.svg" />
+    <None Include="wwwroot\assets\images\heart-selected.svg" />
+    <None Include="wwwroot\assets\images\heart.svg" />
+    <None Include="wwwroot\assets\images\human.svg" />
+    <None Include="wwwroot\assets\images\icomoon.svg" />
+    <None Include="wwwroot\assets\images\icons\arrow-down.svg" />
+    <None Include="wwwroot\assets\images\icons\arrow-right.svg" />
+    <None Include="wwwroot\assets\images\icons\arrow.svg" />
+    <None Include="wwwroot\assets\images\icons\autocomplete-location_2.svg" />
+    <None Include="wwwroot\assets\images\icons\autocomplete-station_2.svg" />
+    <None Include="wwwroot\assets\images\icons\autocomplete-train_2.svg" />
+    <None Include="wwwroot\assets\images\icons\car.svg" />
+    <None Include="wwwroot\assets\images\icons\chat.svg" />
+    <None Include="wwwroot\assets\images\icons\check.svg" />
+    <None Include="wwwroot\assets\images\icons\clock.svg" />
+    <None Include="wwwroot\assets\images\icons\close.svg" />
+    <None Include="wwwroot\assets\images\icons\comingsoon.svg" />
+    <None Include="wwwroot\assets\images\icons\elevator.svg" />
+    <None Include="wwwroot\assets\images\icons\email.svg" />
+    <None Include="wwwroot\assets\images\icons\facebook.svg" />
+    <None Include="wwwroot\assets\images\icons\filter.svg" />
+    <None Include="wwwroot\assets\images\icons\floorplan.svg" />
+    <None Include="wwwroot\assets\images\icons\hamburger.svg" />
+    <None Include="wwwroot\assets\images\icons\handicap.svg" />
+    <None Include="wwwroot\assets\images\icons\heart-selected.svg" />
+    <None Include="wwwroot\assets\images\icons\heart.svg" />
+    <None Include="wwwroot\assets\images\icons\human.svg" />
+    <None Include="wwwroot\assets\images\icons\location.svg" />
+    <None Include="wwwroot\assets\images\icons\map.svg" />
+    <None Include="wwwroot\assets\images\icons\phone.svg" />
+    <None Include="wwwroot\assets\images\icons\photos.svg" />
+    <None Include="wwwroot\assets\images\icons\quote-icon.svg" />
+    <None Include="wwwroot\assets\images\icons\search.svg" />
+    <None Include="wwwroot\assets\images\icons\shortlist-heart-selected.svg" />
+    <None Include="wwwroot\assets\images\icons\shortlist-heart.svg" />
+    <None Include="wwwroot\assets\images\icons\slide-arrow-down.svg" />
+    <None Include="wwwroot\assets\images\icons\slider-arrow-left.svg" />
+    <None Include="wwwroot\assets\images\icons\slider-arrow-right-hover.svg" />
+    <None Include="wwwroot\assets\images\icons\three-dots.svg" />
+    <None Include="wwwroot\assets\images\icons\trainline.svg" />
+    <None Include="wwwroot\assets\images\icons\twitter.svg" />
+    <None Include="wwwroot\assets\images\location.svg" />
+    <None Include="wwwroot\assets\images\map.svg" />
+    <None Include="wwwroot\assets\images\phone.svg" />
+    <None Include="wwwroot\assets\images\photos.svg" />
+    <None Include="wwwroot\assets\images\quote-icon.svg" />
+    <None Include="wwwroot\assets\images\search.svg" />
+    <None Include="wwwroot\assets\images\shortlist-heart-selected.svg" />
+    <None Include="wwwroot\assets\images\shortlist-heart.svg" />
+    <None Include="wwwroot\assets\images\slide-arrow-down.svg" />
+    <None Include="wwwroot\assets\images\slider-arrow-left.svg" />
+    <None Include="wwwroot\assets\images\slider-arrow-right-hover.svg" />
+    <None Include="wwwroot\assets\images\sort_asc.png.webp" />
+    <None Include="wwwroot\assets\images\sort_asc_disabled.png.webp" />
+    <None Include="wwwroot\assets\images\sort_both.png.webp" />
+    <None Include="wwwroot\assets\images\sort_desc.png.webp" />
+    <None Include="wwwroot\assets\images\sort_desc_disabled.png.webp" />
+    <None Include="wwwroot\assets\images\three-dots.svg" />
+    <None Include="wwwroot\assets\images\trainline.svg" />
+    <None Include="wwwroot\assets\images\twitter.svg" />
+    <None Include="wwwroot\assets\images\ui-icons_444444_256x240.png.webp" />
+    <None Include="wwwroot\assets\images\ui-icons_555555_256x240.png.webp" />
+    <None Include="wwwroot\assets\images\ui-icons_777620_256x240.png.webp" />
+    <None Include="wwwroot\assets\images\ui-icons_777777_256x240.png.webp" />
+    <None Include="wwwroot\assets\images\ui-icons_cc0000_256x240.png.webp" />
+    <None Include="wwwroot\assets\images\ui-icons_ffffff_256x240.png.webp" />
+    <None Include="wwwroot\lib\browser-image-compression\browser-image-compression.js" />
+    <None Include="wwwroot\lib\browser-image-compression\browser-image-compression.js.map" />
+    <None Include="wwwroot\lib\browser-image-compression\browser-image-compression.mjs" />
+    <None Include="wwwroot\lib\browser-image-compression\browser-image-compression.mjs.map" />
+    <None Include="wwwroot\lib\qrcodejs\index.svg" />
+    <None Include="wwwroot\lib\qrcodejs\jquery.min.js" />
+    <None Include="wwwroot\lib\qrcodejs\qrcode.js" />
+    <None Include="wwwroot\lib\qrcodejs\qrcode.min.js" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="CustomAttribute\" />
+    <Folder Include="Job\" />
+    <Folder Include="wwwroot\assets\images\news\" />
+    <Folder Include="wwwroot\client-assets\images\purchase\" />
+    <Folder Include="wwwroot\files\AutoExtends\BTA\" />
+    <Folder Include="wwwroot\images\Banner\" />
+    <Folder Include="wwwroot\images\FileUpload\" />
+    <Folder Include="wwwroot\images\TargetGroup\" />
+    <Folder Include="wwwroot\images\user\" />
+    <Folder Include="wwwroot\images\Provider\" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="EPPlus" Version="6.2.0" />
+    <PackageReference Include="QuestPDF" Version="2025.1.0" />
+    <PackageReference Include="X.PagedList.Web.Common" Version="8.0.7" />
+  </ItemGroup>
+
+  <ProjectExtensions><VisualStudio><UserProperties appsettings_1json__JsonSchema="" /></VisualStudio></ProjectExtensions>
+</Project>

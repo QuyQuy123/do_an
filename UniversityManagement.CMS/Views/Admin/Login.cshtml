@@ -1,0 +1,67 @@
+﻿@model Viettin.CBH.Models.AdminLoginViewModel
+
+@{
+	ViewData["Title"] = "Đăng nhập";
+	Layout = "_AdminLoginLayout";
+}
+@Html.AntiForgeryToken()
+<div class="card">
+	<div class="card-body login-card-body">
+		<form asp-route-returnurl="@ViewData["ReturnUrl"]" asp-action="Login" asp-controller="Admin" method="post" autocomplete='off'>
+			<div class="input-group mb-3">
+
+				<label class="col-12">Đăng nhập với tư cách là</label>
+				<select class="custom-select" asp-for="UserType" asp-items="Model.ListUserType"></select>
+			</div>
+			<div class="input-group mb-3">
+				<label class="col-12" asp-for="UserName"></label>
+				<input class="form-control" asp-for="UserName" type="text">
+				<span class="error error-msg">Vui lòng nhập tên đăng nhập</span>
+				<span class="error error-email">Sai định dạng email</span>
+				<div class="error invalid-backend"><span asp-validation-for="UserName"></span></div>
+			</div>
+			<div class="input-group mb-3">
+				<label class="col-12" asp-for="Password"></label>
+				<input class="form-control" type="password" asp-for="Password" autocomplete="new-password">
+				<div class="error invalid-backend"><span asp-validation-for="Password"></span></div>
+				<div class="error invalid-backend"><span>@ViewData["Message"]</span></div>
+			</div>
+			<div class="row">
+				<div class="col-8">
+					<div class="icheck-primary">
+						<input id="remember" type="checkbox" asp-for="RememberMe">
+						<label for="remember">Lưu mật khẩu</label>
+					</div>
+				</div>
+				<div class="col-4 d-flex align-items-end justify-content-end">
+					<button class="btn btn-primary btn-sm" type="submit">Đăng nhập</button>
+				</div>
+			</div>
+		</form>
+		<p class="mb-1 text-right"><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-fotgot-password">Quên mật khẩu</a></p>
+	</div>
+</div>
+<div class="modal fade" id="modal-fotgot-password">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="forgotPasswordForm" autocomplete="off">
+                <div class="modal-body">
+                    <div class="container">
+                        <div class="row form-error">
+                            <div class="col-2"><label>Email</label></div>
+                            <div class="col-10 form-error"><input class="form-control" id="emailForgotPassword" name="Email" /></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="col-12 d-flex justify-content-end"><button class="btn btn-primary" type="submit">Lấy lại mật khẩu</button></div>
+                </div>
+            </form>
+            <p class="fotgot-password-msg"> </p>
+        </div>
+    </div>
+</div>
+
+<script>
+
+</script>

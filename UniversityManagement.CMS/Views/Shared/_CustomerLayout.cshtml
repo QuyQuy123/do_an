@@ -1,0 +1,136 @@
+﻿
+@using Microsoft.AspNetCore.Http;
+@using Viettin.CBH.Services.Services;
+@using Viettin.CBH.Common;
+@using Viettin.CBH.Common.Helpers;
+@inject ISubcriberService userService
+@{
+	ViewData["Title"] = @ViewContext.ViewData["Title"];
+	Layout = "~/Views/Shared/_ClientLayout.cshtml";
+}
+@{
+	var user = userService.GetSubscriberDetail().Result;
+	var controller = ViewContext.RouteData.Values["controller"].ToString().ToLower();
+	var action = ViewContext.RouteData.Values["action"].ToString().ToLower();
+	var personalDetail = controller == "personal" && action == "index" ? "title-active" : "";
+	var policies = controller == "policyclient" && action == "showlistpoliciesondesktop" ? "title-active" : "";
+	var indemnity = controller == "indemnityrequestclient" && action == "index" ? "title-active" : "";
+	var transactions = controller == "policyclient" && action == "showlisttransactionhistories" ? "title-active" : "";
+	var changePassword = controller == "personal" && action == "changepassword" ? "title-active" : "";
+	var classIndemnity = controller == "indemnityrequestclient" && action != "detail" && action != "index" && action != "claimflow" ? "claim-request-profile claim-request"
+		: controller == "indemnityrequestclient" && action == "index" ? "claim-page"
+		: controller == "indemnityrequestclient" && action == "claimflow" ? "claim-request"
+		: controller == "indemnityrequestclient" && action=="detail"
+		? "claim-request personal-selection-contract" : "personal-info";
+	var containerClass = classIndemnity == "claim-page" || classIndemnity == "claim-request" ? "container" : "container none-mobile";
+	var contentClass = classIndemnity == "claim-page" || classIndemnity == "claim-request" ? "d-none" : "";
+}
+<section class="breadcrumb d-none d-md-block">
+	<div class="container">
+		<ul>
+			<li class="breadcrumb__item"><a asp-controller="Home" asp-action="Index">Trang chủ</a></li>
+			<li class="breadcrumb__item"><span>@ViewContext.ViewData["Title"]</span></li>
+		</ul>
+	</div>
+</section>
+<section class="@classIndemnity">
+	@Html.AntiForgeryToken()
+	
+	<div class="@containerClass">
+		<div class="row">
+			<div class="col-12 col-lg-3 content-prioritize @contentClass">
+				<div class="personal-info__left">
+					<div class="row">
+						<div class="col-6 col-lg-12">
+							<div class="tab-desktop">
+								<p class="text"><a class=@personalDetail asp-action="Index" asp-controller="Personal">Thông tin cá nhân</a></p>
+								<p class="text"><a class=@policies asp-action="ShowListPoliciesOnDesktop" asp-controller="PolicyClient">Hợp đồng bảo hiểm</a></p>
+								<p class="text"><a class=@indemnity asp-action="Index" asp-controller="IndemnityRequestClient">Bồi thường</a></p>
+								<p class="text"><a class=@transactions asp-action="ShowListTransactionHistories" asp-controller="PolicyClient">Lịch sử thanh toán</a></p>
+								<p class="text"><a class=@changePassword asp-action="ChangePassword" asp-controller="Personal">Đổi mật khẩu</a></p>
+								
+							</div>
+						</div>
+						<div class="col-6 col-lg-12">
+							<div class="personal-info__left__member">
+								<h3 class="title-member">Thành viên</h3>
+								@foreach (var member in user.MemberOfFamily)
+								{
+									var relationship = member.Relationship.ToString() != "None" ? @StringHelper.GetDisplayName(member.Relationship) : "Chưa có mối quan hệ";
+									<div class="personal-info-private__add-member--each-person">
+										<a class="name" asp-action="MemberFamilyDetails" asp-route-id="@member.Id">@relationship <strong>@member.FullName</strong></a>
+										<a asp-action="MemberFamilyDetails" asp-route-id="@member.Id"><div class="picture"></div></a>
+									</div>
+								}
+								<a class="btn btn-primary" asp-action="CreateMemberFamily" style="color: inherit">Thêm thành viên</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			@RenderBody()
+		</div>
+	</div>
+	@if (controller != "indemnityrequestclient")
+	{
+		<div class="info-person-mobile none-desktop">
+			<div class="container">
+				<div class="info-person-mobile__picture-info">
+					<a class="picture" href="#"><img class="picture-avatar" src="@Url.Action("GetAvatar", "Personal")" alt="" /></a>
+					<div class="info-personal-detail">
+						<h4 class="info-personal-detail__name"><a asp-action="PersonalInfo">@user.FullName</a></h4>
+						<p class="info-personal-detail__phone">@user.PhoneNumber</p>
+					</div>
+				</div>
+				<a class="info-person-mobile__link" asp-action="PersonalInfo">Chi tiết</a>
+			</div>
+		</div>
+	}
+
+	<div class="modal fade" id="uploadAvatarModal" tabindex="-1" role="dialog" aria-labelledby="suscess" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered" role="document">
+			<div class="modal-content">
+				<div class="modal-header"><h4 class="modal-title" id="suscess">Thay ảnh đại diện</h4></div>
+				<div class="modal-body" style="color: black;">
+					<div class="modal-body-content">
+						<div class="row">
+							<div class="col-6 col-sm-4"><button class="btn btn-primary" id="uploadProfileImgBtn" type="submit">Chọn tệp</button></div>
+							<div class="col-1"><input class="input-file" id="uploadProfileImgInp" accept="image/*" style="visibility: hidden;" type="file" name="avatar-upload" /></div>
+							<div class="col-5 col-sm-7 d-flex align-items-center"><p class="file-name-display" id="uploadProfileImgTxt">Chưa có tệp được chọn</p></div>
+						</div>
+					</div>
+					<div class="col-12"><span class="error">Mời bạn chọn ảnh</span></div>
+					<div class="col-12 button--center"><button class="btn btn-outline-primary btn-save-avatar" type="button">Lưu</button></div>
+					<div class="modal-body-alert-success hidden">
+						<span class="upload-sucess hidden">Đổi ảnh thành công</span><button class="btn btn-outline-primary btn-save-avatar-success" type="button">OK</button>
+					</div>
+					<div class="modal-body-alert-fail hidden">
+						<span class="upload-fail hidden">Đổi ảnh thất bại</span><button class="btn btn-outline-primary btn-save-avatar-fail" type="button" data-dismiss="modal">OK</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="modal fade show"
+		 id="qualaVerification-mobile-personal-QOA"
+		 tabindex="-1"
+		 aria-modal="true"
+		 style="display: none; padding-right: 17px;">
+
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content text-center">
+				<div class="modal-header">
+					<h4 class="modal-title" style="font-size: 18px;">Thông báo</h4>
+					<a class="close icon-close" data-dismiss="modal"></a>
+				</div>
+				<div class="modal-body">
+					<div class="modal-body__text">
+						<p style="font-weight: normal;">Vui lòng kiểm tra SMS đã được gửi về điện thoại của Quý khách và làm theo hướng dẫn.</p>
+					</div>
+				</div>
+				<div class="modal-footer"></div>
+			</div>
+		</div>
+	</div>
+</section>
+<span class="loading-icon show"></span>

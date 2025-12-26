@@ -1,0 +1,1233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ProductProviderChangeStatusFail" xml:space="preserve">
+    <value>Active/Deactive nhà cung cấp thất bại</value>
+  </data>
+  <data name="ProductProviderActiveSuccess" xml:space="preserve">
+    <value>Active Đối tác thành công</value>
+  </data>
+  <data name="ArticleCreateSuccess" xml:space="preserve">
+    <value>Tạo bài viết thành công</value>
+  </data>
+  <data name="ArticleCreateFail" xml:space="preserve">
+    <value>Tạo bài viết thất bại</value>
+  </data>
+  <data name="OrderCreateFail" xml:space="preserve">
+    <value>Tạo đơn hàng không thành công</value>
+  </data>
+  <data name="ProductCreateFail" xml:space="preserve">
+    <value>Tạo sản phẩm thất bại</value>
+  </data>
+  <data name="ProductCreateSuccess" xml:space="preserve">
+    <value>Tạo sản phẩm thành công</value>
+  </data>
+  <data name="IndemnityCreateFail" xml:space="preserve">
+    <value>Tạo yêu cầu bồi thường thất bại</value>
+  </data>
+  <data name="IndemnityDocToPartnerUpdateFail" xml:space="preserve">
+    <value>Cập nhật tài liệu bồi thường cho đối tác thất bại</value>
+  </data>
+  <data name="IndemnityCompensateFail" xml:space="preserve">
+    <value>Bồi thường không thành công</value>
+  </data>
+  <data name="UserCreateFail" xml:space="preserve">
+    <value>Tạo người dùng thất bại</value>
+  </data>
+  <data name="FieldNotExist" xml:space="preserve">
+    <value>{0} không tồn tại</value>
+  </data>
+  <data name="ProductGetFail" xml:space="preserve">
+    <value>Lấy dữ liệu sản phẩm thất bại</value>
+  </data>
+  <data name="LoginFail" xml:space="preserve">
+    <value>Mật khẩu không đúng. Vui lòng nhập lại!</value>
+  </data>
+  <data name="LoginRequire" xml:space="preserve">
+    <value>Vui lòng đăng nhập.</value>
+  </data>
+  <data name="MustBeLogin" xml:space="preserve">
+    <value>Bạn cần đăng nhập để thực hiện chức năng này</value>
+  </data>
+  <data name="NotAuthozied" xml:space="preserve">
+    <value>Bạn không đủ quyền hạn thực hiện chức năng này</value>
+  </data>
+  <data name="ProductDetailNotFound" xml:space="preserve">
+    <value>Không tìm thấy chi tiết sản phẩm.</value>
+  </data>
+  <data name="OrderCreated" xml:space="preserve">
+    <value>Đơn hàng đã được tạo</value>
+  </data>
+  <data name="PolicyNotValidation" xml:space="preserve">
+    <value>Thông tin đơn hàng hoặc sản phẩm không hợp lệ</value>
+  </data>
+  <data name="ProductNotFound" xml:space="preserve">
+    <value>Không tìm thấy sản phẩm</value>
+  </data>
+  <data name="ProductObjectInvalid" xml:space="preserve">
+    <value>Product object không hợp lệ</value>
+  </data>
+  <data name="BannerObjectInvalid" xml:space="preserve">
+    <value>Banner object không hợp lệ</value>
+  </data>
+  <data name="CustomerRegisterFail" xml:space="preserve">
+    <value>Tạo khách hàng thất bại</value>
+  </data>
+  <data name="ProductUpdateStatusSuccess" xml:space="preserve">
+    <value>Cập nhật trạng thái sản phẩm thành công</value>
+  </data>
+  <data name="ProductUpdateStatusFail" xml:space="preserve">
+    <value>Cập nhật trạng thái sản phẩm thất bại</value>
+  </data>
+  <data name="ProductUpdatesSuccess" xml:space="preserve">
+    <value>Cập nhật sản phẩm thành công</value>
+  </data>
+  <data name="ProductUpdateFail" xml:space="preserve">
+    <value>Cập nhật sản phẩm thất bại</value>
+  </data>
+  <data name="UserHadDisable" xml:space="preserve">
+    <value>Xin lỗi, bạn không có quyền đăng nhập bằng tài khoản này.</value>
+  </data>
+  <data name="UserHadLogin" xml:space="preserve">
+    <value>Người dùng đã đăng nhập.</value>
+  </data>
+  <data name="UserLoginFail" xml:space="preserve">
+    <value>Đăng nhập thất bại</value>
+  </data>
+  <data name="ArticleNotFound" xml:space="preserve">
+    <value>Không tìm thấy bài viết</value>
+  </data>
+  <data name="FAQContent" xml:space="preserve">
+    <value>Trả lời</value>
+  </data>
+  <data name="FAQCreateError" xml:space="preserve">
+    <value>Không thể tạo FAQ</value>
+  </data>
+  <data name="FAQCreateFail" xml:space="preserve">
+    <value>Tạo câu hỏi thất bại</value>
+  </data>
+  <data name="FAQNotFound" xml:space="preserve">
+    <value>Không tìm thấy FAQ</value>
+  </data>
+  <data name="FAQTitle" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="FAQUpdateFail" xml:space="preserve">
+    <value>Cập nhật FAQ thất bại</value>
+  </data>
+  <data name="FAQUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật FAQ thành công</value>
+  </data>
+  <data name="MaxLengt25000" xml:space="preserve">
+    <value>Độ dài tối đa là 25000</value>
+  </data>
+  <data name="CampaignCreateFail" xml:space="preserve">
+    <value>Tạo chiến dịch thất bại</value>
+  </data>
+  <data name="CampaignCreateSuccess" xml:space="preserve">
+    <value>Tạo chiến dịch thành công</value>
+  </data>
+  <data name="BannerCreateSuccess" xml:space="preserve">
+    <value>Tạo Banner thành công</value>
+  </data>
+  <data name="BannerCreateFail" xml:space="preserve">
+    <value>Tạo Banner thất bại</value>
+  </data>
+  <data name="CheckDuplicateCodeBanner" xml:space="preserve">
+    <value>Mã Banner không thể trùng nhau</value>
+  </data>
+  <data name="BannerUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật banner thành công</value>
+  </data>
+  <data name="BannerUpdateFail" xml:space="preserve">
+    <value>Cập nhật banner thất bại</value>
+  </data>
+  <data name="CheckDuplicateCodeTargetGroup" xml:space="preserve">
+    <value>Mã nhóm đối tượng không thể trùng nhau</value>
+  </data>
+  <data name="TargetGroupCreateSuccess" xml:space="preserve">
+    <value>Tạo nhóm đối tượng thành công</value>
+  </data>
+  <data name="TargetGroupCreateFail" xml:space="preserve">
+    <value>Tạo nhóm đối tượng thất bại</value>
+  </data>
+  <data name="TargetGroupUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật nhóm đối tượng thành công</value>
+  </data>
+  <data name="TargetGroupUpdateFail" xml:space="preserve">
+    <value>Cập nhật nhóm đối tượng thất bại</value>
+  </data>
+  <data name="CustomerCreateNone" xml:space="preserve">
+    <value>Xin lỗi! Hiện không thể đăng ký bằng tài khoản này, vui lòng thử lại.</value>
+  </data>
+  <data name="CustomerExist" xml:space="preserve">
+    <value>Xin lỗi! Người dùng đã tồn tại, vui lòng thử lại số điện thoại, số chứng minh thư, số căn cước công dân hoặc email khác.</value>
+  </data>
+  <data name="CustomerSuccess" xml:space="preserve">
+    <value>Đăng ký thành công!</value>
+  </data>
+  <data name="OTPNotAuth" xml:space="preserve">
+    <value>Chưa xác thực OTP</value>
+  </data>
+  <data name="OTPAuthorized" xml:space="preserve">
+    <value>OTP đã được xác thực</value>
+  </data>
+  <data name="OTPCantSend" xml:space="preserve">
+    <value>Có lỗi trong quá trình gửi OTP, vui lòng thử lại sau</value>
+  </data>
+  <data name="OTPCheckMaxTime" xml:space="preserve">
+    <value>Đã quá số lần nhập OTP, vui lòng thử lại sau.</value>
+  </data>
+  <data name="OTPExp" xml:space="preserve">
+    <value>OTP đã hết hạn, vui lòng gửi mã mới.</value>
+  </data>
+  <data name="OTPGetSuccess" xml:space="preserve">
+    <value>Nhận OTP thành công, vui lòng kiểm tra tin nhắn.</value>
+  </data>
+  <data name="OTPHadAuthorized" xml:space="preserve">
+    <value>Mã OTP đã được sử dụng</value>
+  </data>
+  <data name="OTPSended" xml:space="preserve">
+    <value>Mã OTP đã được gửi, vui lòng kiểm tra tin nhắn hoặc thử lại sau</value>
+  </data>
+  <data name="OTPWrong" xml:space="preserve">
+    <value>Sai mã OTP</value>
+  </data>
+  <data name="PolicyGetDetailFail" xml:space="preserve">
+    <value>Lấy thộng tin hợp đồng thất bại.</value>
+  </data>
+  <data name="RoleAddFail" xml:space="preserve">
+    <value>Tạo nhóm quyền thất bại</value>
+  </data>
+  <data name="RoleAddSuccess" xml:space="preserve">
+    <value>Tạo nhóm quyền thành công</value>
+  </data>
+  <data name="RoleExist" xml:space="preserve">
+    <value>Nhóm quyền đã tồn tại</value>
+  </data>
+  <data name="RoleGetFail" xml:space="preserve">
+    <value>Có lỗi trong quá trình lấy nhóm quyền.</value>
+  </data>
+  <data name="RoleNotExist" xml:space="preserve">
+    <value>Không tìm thấy nhóm quyền, vui lòng thử lại.</value>
+  </data>
+  <data name="RoleUpdateFail" xml:space="preserve">
+    <value>Cập nhật nhóm quyền thất bại.</value>
+  </data>
+  <data name="RoleUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật nhóm quyền thành công.</value>
+  </data>
+  <data name="UserLoginSuccess" xml:space="preserve">
+    <value>Đăng nhập thành công.</value>
+  </data>
+  <data name="UserNotLogin" xml:space="preserve">
+    <value>Người dùng chưa đăng nhập, vui lòng đăng nhập để sử dụng.</value>
+  </data>
+  <data name="OTPCheckFail" xml:space="preserve">
+    <value>Có lỗi trong quá trình kiểm tra OTP, vui lòng thử lại sau</value>
+  </data>
+  <data name="DataIsNull" xml:space="preserve">
+    <value>Vui lòng nhập đủ các thông tin bắt buộc.</value>
+  </data>
+  <data name="FAQSearchFail" xml:space="preserve">
+    <value>Tìm kiếm câu hỏi thất bại</value>
+  </data>
+  <data name="LoginFalse" xml:space="preserve">
+    <value>Có lỗi trong quá trình đăng nhập, vui lòng thử lại.</value>
+  </data>
+  <data name="TransactionHistoryFilterFail" xml:space="preserve">
+    <value>Có lỗi trong quá trình tìm kiếm lịch sử giao dịch.</value>
+  </data>
+  <data name="UserGetFail" xml:space="preserve">
+    <value>Lấy thông tin người dùng thất bại</value>
+  </data>
+  <data name="CampaignGetListFail" xml:space="preserve">
+    <value>Lấy dữ liệu danh sách chiến dịch thất bại</value>
+  </data>
+  <data name="CampaignUpdateFail" xml:space="preserve">
+    <value>Cập nhật chiến dịch thất bại</value>
+  </data>
+  <data name="CampaignUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật chiến dịch thành công</value>
+  </data>
+  <data name="StatusUpdateFail" xml:space="preserve">
+    <value>Cập nhật trạng thái thất bại</value>
+  </data>
+  <data name="CheckExistCommunicationFail" xml:space="preserve">
+    <value>Kiểm tra tồn tại kênh truyền thông thất bại</value>
+  </data>
+  <data name="CampaignGetFail" xml:space="preserve">
+    <value>Lấy dữ liệu chiến dịch thất bại</value>
+  </data>
+  <data name="ProductProviderNotFound" xml:space="preserve">
+    <value>Không tìm thấy Đối tác</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="ProductGetSuccess" xml:space="preserve">
+    <value>Lấy thông tin sản phẩm thành công.</value>
+  </data>
+  <data name="RateChargeChangeStatusFail" xml:space="preserve">
+    <value>Cập nhật trạng thái tỷ lệ phí thất bại</value>
+  </data>
+  <data name="CampaignProductCreateFail" xml:space="preserve">
+    <value>Tạo dữ liệu chiến dịch sản phẩm thất bại</value>
+  </data>
+  <data name="CommunicationCreateFail" xml:space="preserve">
+    <value>Tạo kênh truyền thông thất bại</value>
+  </data>
+  <data name="RateChargeCreateSuccess" xml:space="preserve">
+    <value>Tạo tỷ lệ phí thành công</value>
+  </data>
+  <data name="RateChargeCreateFail" xml:space="preserve">
+    <value>Tạo tỷ lệ phí thất bại</value>
+  </data>
+  <data name="SaleSettingCreateFail" xml:space="preserve">
+    <value>Tạo dữ liệu kênh bán hàng thất bại</value>
+  </data>
+  <data name="CampaignProductDeleteFail" xml:space="preserve">
+    <value>Xóa dữ liệu chiến dịch sản phẩm thất bại</value>
+  </data>
+  <data name="CommunicationDeleteFail" xml:space="preserve">
+    <value>Xóa dữ liệu kênh truyền thông thất bại</value>
+  </data>
+  <data name="SaleSettingDeleteFail" xml:space="preserve">
+    <value>Xóa dữ liệu kênh bán hàng thất bại</value>
+  </data>
+  <data name="CampaignProductGetFail" xml:space="preserve">
+    <value>Lấy dữ liệu chiến dịch sản phẩm thất bại</value>
+  </data>
+  <data name="CommunicationMethodGetFail" xml:space="preserve">
+    <value>Lấy dữ liệu kênh truyền thông thất bại</value>
+  </data>
+  <data name="RateChargeGetFail" xml:space="preserve">
+    <value>Lấy thông tin tỷ lệ phí thất bại</value>
+  </data>
+  <data name="SaleSettingGetFail" xml:space="preserve">
+    <value>Lấy dữ liệu kênh bán hàng thất bại</value>
+  </data>
+  <data name="ModelDataIsValid" xml:space="preserve">
+    <value>Dữ liệu nhập vào không đúng</value>
+  </data>
+  <data name="RateChargeUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật tỷ lệ phí thành công</value>
+  </data>
+  <data name="RateChargeUpdateFail" xml:space="preserve">
+    <value>Cập nhật tỷ lệ phí thất bại</value>
+  </data>
+  <data name="CustomerGetFail" xml:space="preserve">
+    <value>Lấy thông tin khách hàng thất bại</value>
+  </data>
+  <data name="PaymentMethodGetFail" xml:space="preserve">
+    <value>Lấy thông tin phương thức thanh toán thất bại</value>
+  </data>
+  <data name="OrderUpdated" xml:space="preserve">
+    <value>Đơn hàng đã được cập nhật</value>
+  </data>
+  <data name="FAQGetFail" xml:space="preserve">
+    <value>Lấy câu hỏi thất bại</value>
+  </data>
+  <data name="OrderExist" xml:space="preserve">
+    <value>Đơn hàng đã tồn tại</value>
+  </data>
+  <data name="StatusUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật trạng thái thành công</value>
+  </data>
+  <data name="CampaignNotActive" xml:space="preserve">
+    <value>Chiến dịch đã dừng hoạt động</value>
+  </data>
+  <data name="CampaignNotFound" xml:space="preserve">
+    <value>Không tìm thấy chiến dịch</value>
+  </data>
+  <data name="TransactionCreateFail" xml:space="preserve">
+    <value>Có lỗi trong quá trình tạo lịch sử giao dịch</value>
+  </data>
+  <data name="PolicyCreateFail" xml:space="preserve">
+    <value>Tạo hợp đồng thất bại</value>
+  </data>
+  <data name="ProductPackDetailGetFail" xml:space="preserve">
+    <value>Lấy thông tin chi tiết sản phẩm thất bại</value>
+  </data>
+  <data name="RateChargeNotFound" xml:space="preserve">
+    <value>Không có thiết lập tỷ lệ phí nào</value>
+  </data>
+  <data name="ProviderCreateFail" xml:space="preserve">
+    <value>Tạo đối tác thất bại</value>
+  </data>
+  <data name="PolicyUpdateFail" xml:space="preserve">
+    <value>Cập nhật hợp đồng thất bại</value>
+  </data>
+  <data name="ProviderNotFound" xml:space="preserve">
+    <value>Không tìm thấy nhà cung cấp.</value>
+  </data>
+  <data name="FileExtensionNotMatch" xml:space="preserve">
+    <value>File tải lên không đúng, định dạng cho phép: xlsx</value>
+  </data>
+  <data name="FileIsNull" xml:space="preserve">
+    <value>File tải lên không có dữ liệu.</value>
+  </data>
+  <data name="FileReadFail" xml:space="preserve">
+    <value>Đọc file tải lên thất bại</value>
+  </data>
+  <data name="TransactionCompareFail" xml:space="preserve">
+    <value>Có lỗi trong quá trình tính chênh lệch.</value>
+  </data>
+  <data name="TransactionOverExcel" xml:space="preserve">
+    <value>Không thể xuất với số bản ghi lớn hơn 2000 với Excel, vui lòng  chuyển sang file CSV hoặc sử dụng bộ lọc để giảm số lượng bản ghi.</value>
+  </data>
+  <data name="PhoneNumberInvalid" xml:space="preserve">
+    <value>Số điện thoại không đúng định dạng.</value>
+  </data>
+  <data name="SMSRemind" xml:space="preserve">
+    <value>Tai khoan cua Quy khach khong du {0} dong de gia han hop dong bao hiem {1} vao ngay {2}. Quy khach vui long nap them tien vao tai khoan de hop dong duoc gia han thanh cong. Tran trong!</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Người dùng chưa đăng ký hoặc chưa được kích hoạt.</value>
+  </data>
+  <data name="UserResetPasswordFail" xml:space="preserve">
+    <value>Cập nhật mật khẩu thất bại.</value>
+  </data>
+  <data name="UserResetPasswordMessage" xml:space="preserve">
+    <value>Mat khau dang nhap moi cua ban la: {0}</value>
+  </data>
+  <data name="UserUpdateFail" xml:space="preserve">
+    <value>Cập nhật người dùng thất bại</value>
+  </data>
+  <data name="OrderPendingPaymentNotFound" xml:space="preserve">
+    <value>Không có đơn hàng chờ thanh toán</value>
+  </data>
+  <data name="PaymentFail" xml:space="preserve">
+    <value>Thanh toán đơn hàng thất bại: {0}</value>
+  </data>
+  <data name="PolicyExtendSuccess" xml:space="preserve">
+    <value>Gia hạn hợp đồng thành công.</value>
+  </data>
+  <data name="PolicyNotFound" xml:space="preserve">
+    <value>Hợp đồng không tồn tại.</value>
+  </data>
+  <data name="ProductCategoryNotFound" xml:space="preserve">
+    <value>Không tìm thấy nhóm sản phẩm nào</value>
+  </data>
+  <data name="ProductConfigIndexSuccess" xml:space="preserve">
+    <value>Cập nhật thứ tự sản phẩm thành công</value>
+  </data>
+  <data name="ProductConfigIndexFail" xml:space="preserve">
+    <value>Cập nhật thứ tự sản phẩm thất bại</value>
+  </data>
+  <data name="OrderNotFound" xml:space="preserve">
+    <value>Mã đơn hàng không tồn tại</value>
+  </data>
+  <data name="PaymentSuccess" xml:space="preserve">
+    <value>Thanh toán hợp đồng thành công.</value>
+  </data>
+  <data name="PolicyCancelSuccess" xml:space="preserve">
+    <value>Huỷ hợp đồng thành công</value>
+  </data>
+  <data name="PaymentNotAvailable" xml:space="preserve">
+    <value>Phương thức thanh toán không khả dụng.</value>
+  </data>
+  <data name="AttributeInvalid" xml:space="preserve">
+    <value>{0} không hợp lệ</value>
+  </data>
+  <data name="CycleTypeInvalid" xml:space="preserve">
+    <value>Chu kì thanh toán không đúng định dạng.</value>
+  </data>
+  <data name="DateInvalid" xml:space="preserve">
+    <value>Ngày không đúng định dạng.</value>
+  </data>
+  <data name="EmailInvalid" xml:space="preserve">
+    <value>Email không đúng định dạng.</value>
+  </data>
+  <data name="PasswordResetSuccess" xml:space="preserve">
+    <value>Đặt lại mật khẩu thành công.</value>
+  </data>
+  <data name="SubTypeInvalid" xml:space="preserve">
+    <value>Bảo hiểm chỉ áp dụng cho thuê bao Viettel. Quý khách vui lòng kiểm tra và thực hiện lại</value>
+  </data>
+  <data name="BannerChangeStatusFail" xml:space="preserve">
+    <value>Active/Deactive Banner thất bại</value>
+  </data>
+  <data name="BannerChangeStatusSuccess" xml:space="preserve">
+    <value>Active/Deactive Banner thành công</value>
+  </data>
+  <data name="DataInvalid" xml:space="preserve">
+    <value>Dữ liệu không đúng định dạng.</value>
+  </data>
+  <data name="UserNotExist" xml:space="preserve">
+    <value>Người dùng chưa tạo tài khoản</value>
+  </data>
+  <data name="AttributeNameInvalid" xml:space="preserve">
+    <value>Tên {0} không hợp lệ.</value>
+  </data>
+  <data name="InvalidPhoneNumber" xml:space="preserve">
+    <value>Số điện thoại không hợp lệ</value>
+  </data>
+  <data name="InvalidProductCode" xml:space="preserve">
+    <value>Mã sản phẩm không hợp lệ</value>
+  </data>
+  <data name="UserHadExist" xml:space="preserve">
+    <value>Người dùng đã tồn tại.</value>
+  </data>
+  <data name="OTPLimit" xml:space="preserve">
+    <value>Đã quá số lần gửi OTP, vui lòng thử lại vào ngày hôm sau.</value>
+  </data>
+  <data name="ExtendSuccess" xml:space="preserve">
+    <value>Gia hạn thành công.</value>
+  </data>
+  <data name="DatetimeInvalid" xml:space="preserve">
+    <value>Thông tin ngày tháng không đúng định dạng.</value>
+  </data>
+  <data name="ArticleUpdateFail" xml:space="preserve">
+    <value>Cập nhật bài viết thất bại</value>
+  </data>
+  <data name="ArticleUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật bài viết thành công</value>
+  </data>
+  <data name="ArticleSearchFail" xml:space="preserve">
+    <value>Tìm kiếm bài viết thất bại</value>
+  </data>
+  <data name="ArticleSearchSuccess" xml:space="preserve">
+    <value>Tìm kiếm bài viết thành công</value>
+  </data>
+  <data name="BannerSearchFail" xml:space="preserve">
+    <value>Tìm kiếm thông tin banner thất bại</value>
+  </data>
+  <data name="ProductAttributeUpdateFail" xml:space="preserve">
+    <value>Cập nhật thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductAttributeUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật thuộc tính sản phẩm thành công</value>
+  </data>
+  <data name="BannerGetFail" xml:space="preserve">
+    <value>Lấy thông tin banner thất bại</value>
+  </data>
+  <data name="BannerUpdateIndexFail" xml:space="preserve">
+    <value>Cập nhật thứ tự banner thất bại</value>
+  </data>
+  <data name="BenefitUpdateFail" xml:space="preserve">
+    <value>Cập nhật quyền lợi sản phẩm thất bại</value>
+  </data>
+  <data name="FileDeleteFail" xml:space="preserve">
+    <value>Xóa file thất bại</value>
+  </data>
+  <data name="FileUploadFail" xml:space="preserve">
+    <value>Upload file thất bại</value>
+  </data>
+  <data name="RateChargeSearchFail" xml:space="preserve">
+    <value>Tìm kiếm tỉ lệ phí thất bại</value>
+  </data>
+  <data name="RequestJsonMappingDeleteFail" xml:space="preserve">
+    <value>Xóa thông tin mapping thuộc tính thất bại</value>
+  </data>
+  <data name="SMSChasingDeleteFail" xml:space="preserve">
+    <value>Xóa thông tin đăng ký SMS thất bại</value>
+  </data>
+  <data name="StoredFileCreateFail" xml:space="preserve">
+    <value>Tạo file thất bại</value>
+  </data>
+  <data name="StoredFileDeleteFail" xml:space="preserve">
+    <value>Xóa file thất bại</value>
+  </data>
+  <data name="StoredFileGetFail" xml:space="preserve">
+    <value>Lấy file thất bại</value>
+  </data>
+  <data name="StoredFileUpdateFail" xml:space="preserve">
+    <value>Cập nhật file thất bại</value>
+  </data>
+  <data name="TargetGroupChangeStatusFail" xml:space="preserve">
+    <value>Cập nhật trạng thái nhóm đối tượng thất bại</value>
+  </data>
+  <data name="TargetGroupGetActiveFail" xml:space="preserve">
+    <value>Lấy thông tin tất cả các nhóm đối tượng active thất bại</value>
+  </data>
+  <data name="TargetGroupGetAllFail" xml:space="preserve">
+    <value>Lấy thông tin tất cả nhóm đối tượng thất bại</value>
+  </data>
+  <data name="TargetGroupGetFail" xml:space="preserve">
+    <value>Lấy thông tin nhóm đối tượng thất bại</value>
+  </data>
+  <data name="TargetGroupSearchFail" xml:space="preserve">
+    <value>Tìm kiếm nhóm đối tượng thất bại</value>
+  </data>
+  <data name="OrderCheckError" xml:space="preserve">
+    <value>Thông tin đơn hàng không hợp lệ</value>
+  </data>
+  <data name="OrderGetFail" xml:space="preserve">
+    <value>Lấy thông tin đơn hàng thất bại</value>
+  </data>
+  <data name="OrderUpdateFail" xml:space="preserve">
+    <value>Cập nhật thông tin đơn hàng thất bại</value>
+  </data>
+  <data name="OrderUpdateStatusFail" xml:space="preserve">
+    <value>Cập nhật trạng thái đơn hàng thất bại</value>
+  </data>
+  <data name="ProductPackGetFail" xml:space="preserve">
+    <value>Lấy thông tin gói sản phẩm thất bại</value>
+  </data>
+  <data name="ProviderPolicyCreateFail" xml:space="preserve">
+    <value>Tạo hợp đồng đối tác thất bại</value>
+  </data>
+  <data name="ProviderPolicyGetFail" xml:space="preserve">
+    <value>Lấy hợp đồng đối tác thất bại</value>
+  </data>
+  <data name="ProviderPolicyUpdateFail" xml:space="preserve">
+    <value>Cập nhật hợp đồng đối tác thất bại</value>
+  </data>
+  <data name="APITransactionCreateFail" xml:space="preserve">
+    <value>Tạo giao dịch API thất bại</value>
+  </data>
+  <data name="ArticleActivePendingFail" xml:space="preserve">
+    <value>Kích hoạt những bài viết đang chờ thất bại</value>
+  </data>
+  <data name="ArticleCategoryChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái danh mục bài viết thất bại</value>
+  </data>
+  <data name="ArticleCategoryCreateFail" xml:space="preserve">
+    <value>Tạo danh mục bài viết thất bại</value>
+  </data>
+  <data name="ArticleCategoryDeleteFail" xml:space="preserve">
+    <value>Xóa dữ liệu danh mục bài báo thất bại</value>
+  </data>
+  <data name="ArticleCategoryGetFail" xml:space="preserve">
+    <value>Lấy danh mục bài viết thất bại</value>
+  </data>
+  <data name="ArticleCategorySearchFail" xml:space="preserve">
+    <value>Tìm kiếm danh mục bài viết thất bại</value>
+  </data>
+  <data name="ArticleCategoryUpdateFail" xml:space="preserve">
+    <value>Cập nhật dữ liệu danh mục bài báo thất bại</value>
+  </data>
+  <data name="ArticleChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái bài viết thất bại</value>
+  </data>
+  <data name="ArticleDeleteFail" xml:space="preserve">
+    <value>Xóa dữ liệu bài báo thất bại</value>
+  </data>
+  <data name="ArticleGetFail" xml:space="preserve">
+    <value>Lấy bài báo thất bại</value>
+  </data>
+  <data name="AttributeSearchFail" xml:space="preserve">
+    <value>Tìm kiếm thuộc tính thất bại</value>
+  </data>
+  <data name="BenefitDeleteFail" xml:space="preserve">
+    <value>Xóa lợi ích thất bại</value>
+  </data>
+  <data name="BenefitGetFail" xml:space="preserve">
+    <value>Lấy lợi ích thất bại</value>
+  </data>
+  <data name="BenefitSettingsDeleteFail" xml:space="preserve">
+    <value>Xóa cài đặt lợi ích thất bại</value>
+  </data>
+  <data name="CampaignChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái chiến dịch thất bại</value>
+  </data>
+  <data name="CampaignDeleteFail" xml:space="preserve">
+    <value>Xóa chiến dịch thất bại</value>
+  </data>
+  <data name="CampaignSearchFail" xml:space="preserve">
+    <value>Không tìm thấy chiến dịch</value>
+  </data>
+  <data name="CommunicationCheckExistFail" xml:space="preserve">
+    <value>Kiểm tra sự tồn tại của phương thức liên lạc thất bại</value>
+  </data>
+  <data name="CommunicationMethodCreateFail" xml:space="preserve">
+    <value>Tạo phương thức liên lạc thất bại</value>
+  </data>
+  <data name="CommunicationPrimaryMethodGetFail" xml:space="preserve">
+    <value>Tạo phương thức liên lạc chính thất bại</value>
+  </data>
+  <data name="CustomerCreateFail" xml:space="preserve">
+    <value>Tạo khách hàng thất bại</value>
+  </data>
+  <data name="CustomerDeleteFail" xml:space="preserve">
+    <value>Xóa người dùng thất bại</value>
+  </data>
+  <data name="CustomerFamilyCreateFail" xml:space="preserve">
+    <value>Tạo thành viên gia đình người dùng thất bại</value>
+  </data>
+  <data name="CustomerFamilyDeleteFail" xml:space="preserve">
+    <value>Xóa thành viên gia đình người dùng thất bại</value>
+  </data>
+  <data name="CustomerFamilyGetFail" xml:space="preserve">
+    <value>Lấy thông tin gia đình khách hàng thất bại</value>
+  </data>
+  <data name="CustomerFamilyUpdateFail" xml:space="preserve">
+    <value>Cập nhật thành viên gia đình người dùng thất bại</value>
+  </data>
+  <data name="CustomerIdCheckFail" xml:space="preserve">
+    <value>Kiểm tra Id khách hàng thất bại</value>
+  </data>
+  <data name="CustomerPendingPayOrderGetFail" xml:space="preserve">
+    <value>Lấy thông tin đơn hàng chờ thanh toán của khách hàng thất bại</value>
+  </data>
+  <data name="CustomerUpdateFail" xml:space="preserve">
+    <value>Cập nhật người dùng thất bại</value>
+  </data>
+  <data name="FAQDeleteFail" xml:space="preserve">
+    <value>Xóa FAQ thất bại</value>
+  </data>
+  <data name="IndemnityGetFail" xml:space="preserve">
+    <value>Lấy thông tin bồi thường thất bại</value>
+  </data>
+  <data name="IndemnityHistoryGetFail" xml:space="preserve">
+    <value>Lấy lịch sử bồi thường thất bại</value>
+  </data>
+  <data name="IndemnityUpdateFail" xml:space="preserve">
+    <value>Cập nhật bồi thường thất bại</value>
+  </data>
+  <data name="ProductAttributeDeleteFail" xml:space="preserve">
+    <value>Xóa thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductAttributeGetActiveFail" xml:space="preserve">
+    <value>Lấy thuộc tính sản phẩm đang hoạt động thất bại</value>
+  </data>
+  <data name="ProductAttributeGetFail" xml:space="preserve">
+    <value>Lấy thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductChildAttributeIdGetFail" xml:space="preserve">
+    <value>Lấy Id thuộc tính sản phẩm con thất bại</value>
+  </data>
+  <data name="ProductParentAttributeGetFail" xml:space="preserve">
+    <value>Lấy thuộc tính cha của sản phẩm thất bại</value>
+  </data>
+  <data name="ConfigProductGetFail" xml:space="preserve">
+    <value>Lấy tùy chỉnh sản phẩm thất bại</value>
+  </data>
+  <data name="JsonAttributeCheckFail" xml:space="preserve">
+    <value>Kiểm tra thuộc tính Json thất bại</value>
+  </data>
+  <data name="JsonStructureGetFail" xml:space="preserve">
+    <value>Lấy cấu trúc Json thất bại</value>
+  </data>
+  <data name="OrderDeleteFail" xml:space="preserve">
+    <value>Xóa đơn hàng thất bại</value>
+  </data>
+  <data name="OTPTransactionActivateFail" xml:space="preserve">
+    <value>Kích hoạt giao dịch OTP thất bại</value>
+  </data>
+  <data name="OTPTransactionCreateFail" xml:space="preserve">
+    <value>Tạo giao dịch OTP thất bại</value>
+  </data>
+  <data name="OTPTransactionUpdateFail" xml:space="preserve">
+    <value>Cập nhật giao dịch OTP thất bại</value>
+  </data>
+  <data name="PercentageComissionGetFail" xml:space="preserve">
+    <value>Lấy phần trăm hoa hồng thất bại</value>
+  </data>
+  <data name="PolicyExtensionHistoryCreateFail" xml:space="preserve">
+    <value>Tạo lịch sử gia hạn hợp đồng thất bại</value>
+  </data>
+  <data name="ProductAttributeCreateFail" xml:space="preserve">
+    <value>Tạo thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductCategoryGetFail" xml:space="preserve">
+    <value>Lấy danh mục sản phẩm thất bại</value>
+  </data>
+  <data name="ProductChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái cho sản phẩm thất bại</value>
+  </data>
+  <data name="ProductDeleteFail" xml:space="preserve">
+    <value>Xóa sản phẩm thất bại</value>
+  </data>
+  <data name="ProductPackDetailUpdateFail" xml:space="preserve">
+    <value>Cập nhật gói sản phẩm thất bại</value>
+  </data>
+  <data name="ProductProviderGetFail" xml:space="preserve">
+    <value>Lấy nhà cung cấp sản phẩm thất bại</value>
+  </data>
+  <data name="ProductSetActiveFail" xml:space="preserve">
+    <value>Đặt trạng thái hoạt động cho sản phẩm thất bại</value>
+  </data>
+  <data name="SystemAdminGetFail" xml:space="preserve">
+    <value>Lấy admin hệ thống thất bại</value>
+  </data>
+  <data name="ViettelPayAccountCheckFail" xml:space="preserve">
+    <value>Kiểm tra tài khoản Viettel Pay thất bại</value>
+  </data>
+  <data name="ViettelPayIndemnityPayFail" xml:space="preserve">
+    <value>Chi hộ bồi thường qua Viettel Pay thất bại</value>
+  </data>
+  <data name="ProductPackDetailPaymentGetFail" xml:space="preserve">
+    <value>Lấy thông tin phương thức thanh toán chi tiết gói sản phẩm thất bại</value>
+  </data>
+  <data name="JsonAttributeValidateFail" xml:space="preserve">
+    <value>Kiểm tra thông tin json thất bại</value>
+  </data>
+  <data name="ProductAttributeSettingCheckExistFail" xml:space="preserve">
+    <value>Kiểm tra tồn tại cài đặt thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductAttributeSettingCreateFail" xml:space="preserve">
+    <value>Tạo cài đặt thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProductAttributeSettingDeleteFail" xml:space="preserve">
+    <value>Xóa cài đặt thuộc tính sản phẩm thất bại</value>
+  </data>
+  <data name="ProviderHistoryCreateFail" xml:space="preserve">
+    <value>Tạo lịch sử đối tác thất bại</value>
+  </data>
+  <data name="ProviderHistoryGetFail" xml:space="preserve">
+    <value>Lấy lịch sử đối tác thất bại</value>
+  </data>
+  <data name="RoleGetClaimFail" xml:space="preserve">
+    <value>Lấy quyền từ nhóm quyền thất bại</value>
+  </data>
+  <data name="RoleSearchFail" xml:space="preserve">
+    <value>Tìm kiếm quyền thất bại</value>
+  </data>
+  <data name="InvalidSubscription" xml:space="preserve">
+    <value>Có lỗi trong quá trình kiểm tra thuê bao/Thuê bao không hợp lệ</value>
+  </data>
+  <data name="PolicyAutoExtendFail" xml:space="preserve">
+    <value>Tự động gia hạn thất bại</value>
+  </data>
+  <data name="PolicyCancelFail" xml:space="preserve">
+    <value>Hủy hợp đồng thất bại</value>
+  </data>
+  <data name="PolicyExtendFail" xml:space="preserve">
+    <value>Gia hạn hợp đồng thất bại</value>
+  </data>
+  <data name="PolicyGetFail" xml:space="preserve">
+    <value>Lấy hợp đồng thất bại</value>
+  </data>
+  <data name="PolicyAutoExtendFullFail" xml:space="preserve">
+    <value>Job: Tự động gia hạn loại full thất bại</value>
+  </data>
+  <data name="PolicyAutoExtendType1Fail" xml:space="preserve">
+    <value>Job: Tự động gia hạn loại 1 thất bại</value>
+  </data>
+  <data name="PolicyAutoExtendType2Fail" xml:space="preserve">
+    <value>Job: Tự động gia hạn loại 2 thất bại</value>
+  </data>
+  <data name="PolicyChangePaymentMethod" xml:space="preserve">
+    <value>Thay đổi hình thức thanh toán/gia hạn thất bại</value>
+  </data>
+  <data name="PolicyGenerateReportsFail" xml:space="preserve">
+    <value>Job: Tự động gia hạn: Xuất report thất bại</value>
+  </data>
+  <data name="PolicyGetExpiredFail" xml:space="preserve">
+    <value>Job: Lấy thông tin hợp đồng hết hạn thất bại</value>
+  </data>
+  <data name="PolicyGetJsonAttributeFail" xml:space="preserve">
+    <value>Lấy thông tin json thuộc tính thất bại</value>
+  </data>
+  <data name="PolicyGetNeedRemindFail" xml:space="preserve">
+    <value>Job: Lấy thông tin hợp đồng cần nhắc nợ thất bại</value>
+  </data>
+  <data name="PolicySearchFail" xml:space="preserve">
+    <value>Tìm kiếm thông tin hợp đồng thất bại</value>
+  </data>
+  <data name="PolicyUploadFTPFail" xml:space="preserve">
+    <value>Job: Upload file FTP thất bại</value>
+  </data>
+  <data name="ResetDailyAutoExtendAttemptsFail" xml:space="preserve">
+    <value>Job: Reset số lần gia hạn tự động hàng ngày thất bại</value>
+  </data>
+  <data name="SMSCancelSendSuccessfulFail" xml:space="preserve">
+    <value>Gửi tin nhắn hủy thất bại</value>
+  </data>
+  <data name="TransactionHistoryGetFail" xml:space="preserve">
+    <value>Lấy thông tin lịch sử giao dịch thất bại</value>
+  </data>
+  <data name="AttributeChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái thuộc tính thất bại</value>
+  </data>
+  <data name="AdminUserGetFail" xml:space="preserve">
+    <value>Lấy admin user thất bại</value>
+  </data>
+  <data name="AdminUserRegisterFail" xml:space="preserve">
+    <value>Đăng kí user admin thất bại</value>
+  </data>
+  <data name="ClaimAuthGetFail" xml:space="preserve">
+    <value>Lấy xác thực claim thất bại</value>
+  </data>
+  <data name="EmailCheckFail" xml:space="preserve">
+    <value>Kiểm tra email thất bại</value>
+  </data>
+  <data name="IndemnityRequestProcessFail" xml:space="preserve">
+    <value>Xử lí cập nhật yêu cầu bồi thường thất bại</value>
+  </data>
+  <data name="IndemnityStatusUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật trạng thái bồi thường thành công!</value>
+  </data>
+  <data name="PasswordChangeFail" xml:space="preserve">
+    <value>Thay đổi mật khẩu thất bại</value>
+  </data>
+  <data name="PasswordCheckFail" xml:space="preserve">
+    <value>Kiểm tra password thất bại</value>
+  </data>
+  <data name="PasswordResetTokenGetFail" xml:space="preserve">
+    <value>Lấy token reset password thất bại</value>
+  </data>
+  <data name="PasswordSetFail" xml:space="preserve">
+    <value>Đặt mật khẩu thất bại</value>
+  </data>
+  <data name="ProductProviderCreateFail" xml:space="preserve">
+    <value>Tạo nhà cung cấp sản phẩm thất bại</value>
+  </data>
+  <data name="ProductProviderUpdateFail" xml:space="preserve">
+    <value>Cập nhật nhà cung cấp sản phẩm thất bại</value>
+  </data>
+  <data name="RoleNameGetFail" xml:space="preserve">
+    <value>Lấy tên role thất bại</value>
+  </data>
+  <data name="SecurityStampUpdateFail" xml:space="preserve">
+    <value>Cập nhật đóng dấu bảo mật thất bại</value>
+  </data>
+  <data name="TemporaryOrderGetFail" xml:space="preserve">
+    <value>Lấy đơn hàng tạm thời thất bại</value>
+  </data>
+  <data name="UserChangeStatusFail" xml:space="preserve">
+    <value>Thay đổi trạng thái người dùng thất bại</value>
+  </data>
+  <data name="UserInRoleCheckFail" xml:space="preserve">
+    <value>Kiểm tra user trong role thất bại</value>
+  </data>
+  <data name="UserLogoutFail" xml:space="preserve">
+    <value>Đăng xuất user thất bại</value>
+  </data>
+  <data name="UserSigninCheckFail" xml:space="preserve">
+    <value>Kiểm tra trạng thái đăng nhập user thất bại</value>
+  </data>
+  <data name="ProductPackUpdateFail" xml:space="preserve">
+    <value>Cập nhật gói sản phẩm thất bại</value>
+  </data>
+  <data name="ProductSaleMethodCommissionDeleteFail" xml:space="preserve">
+    <value>Xóa phương thức thanh toán sản phẩm thất bại</value>
+  </data>
+  <data name="ProductSaleMethodCommissionUpdateFail" xml:space="preserve">
+    <value>Cập nhật phương thức thanh toán sản phẩm thất bại</value>
+  </data>
+  <data name="CreatePolicyOnPartnerFailed" xml:space="preserve">
+    <value>Tạo hợp đồng tại core bảo hiểm lỗi.</value>
+  </data>
+  <data name="UserRegisterInvalidPhoneNumber" xml:space="preserve">
+    <value>Đăng ký không thành công. Thuê bao của Quý khách đang không hoạt động hoặc không phải là thuê bao Viettel</value>
+  </data>
+  <data name="GetListTargetGroupsFail" xml:space="preserve">
+    <value>Lấy thông tin Nhóm đối tượng thất bại</value>
+  </data>
+  <data name="IndemnityHistoryCreateFail" xml:space="preserve">
+    <value>Tạo lịch sử yêu cầu bồi thường thất bại</value>
+  </data>
+  <data name="ViettelSyncPolicyFail" xml:space="preserve">
+    <value>Đồng bộ thông tin hợp đồng thất bại</value>
+  </data>
+  <data name="TargetGroupUpdateIndexFail" xml:space="preserve">
+    <value>Cập nhật thứ tự Nhóm đối tượng thất bại</value>
+  </data>
+  <data name="BannerActiveTooMuch" xml:space="preserve">
+    <value>Số lượng Banner đã Active không được vượt quá {0} !</value>
+  </data>
+  <data name="BannerSortFail" xml:space="preserve">
+    <value>Sắp xếp Banner không thành công</value>
+  </data>
+  <data name="BannerSortSuccess" xml:space="preserve">
+    <value>Sắp xếp Banner thành công</value>
+  </data>
+  <data name="FileUploadInvalidImageType" xml:space="preserve">
+    <value>Định dạng file ảnh không hợp lệ</value>
+  </data>
+  <data name="TargetGroupChangeStatusSuccess" xml:space="preserve">
+    <value>Cập nhật trạng thái nhóm đối tượng thành công</value>
+  </data>
+  <data name="FileUploadInvalidExtension" xml:space="preserve">
+    <value>Định dạng file không hợp lệ</value>
+  </data>
+  <data name="AvatarUpdateFail" xml:space="preserve">
+    <value>Cập nhật ảnh đại diện thất bại</value>
+  </data>
+  <data name="CurrentUserGetDetailFail" xml:space="preserve">
+    <value>Lấy thông tin chi tiết người dùng hiện tại thất bại</value>
+  </data>
+  <data name="CurrentUserGetFail" xml:space="preserve">
+    <value>Lấy thông tin người dùng hiện tại thất bại</value>
+  </data>
+  <data name="FamilyMemberGetByRelationshipFail" xml:space="preserve">
+    <value>Lấy thành viên gia đình theo mối quan hệ thất bại</value>
+  </data>
+  <data name="PersonalGetInfoFail" xml:space="preserve">
+    <value>Lấy thông tin cá nhân thất bại</value>
+  </data>
+  <data name="PersonalIndexViewFail" xml:space="preserve">
+    <value>Hiển thị view trang cá nhân thất bại</value>
+  </data>
+  <data name="IpBlackListCreateFail" xml:space="preserve">
+    <value>Tạo Ip blacklist thất bại</value>
+  </data>
+  <data name="IpBlackListDeleteFail" xml:space="preserve">
+    <value>Xóa Ip blacklist thất bại</value>
+  </data>
+  <data name="IpBlackListGetFail" xml:space="preserve">
+    <value>Lấy thông tin Ip blacklist thất bại</value>
+  </data>
+  <data name="BlockIP" xml:space="preserve">
+    <value>Quý khách đã nhập sai mật khẩu 5 lần, vui lòng thực hiện lại sau 10 phút.</value>
+  </data>
+  <data name="IpBlackListGetSuccess" xml:space="preserve">
+    <value>Lấy thông tin IpBlackList thành công</value>
+  </data>
+  <data name="InvalidRateChargeEffectiveDate" xml:space="preserve">
+    <value>Thông tin thời gian hiệu lực của tỉ lệ phí không hợp lệ</value>
+  </data>
+  <data name="ViettelSyncPolicySuccess" xml:space="preserve">
+    <value>Đồng bộ thông tin hợp đồng thành công</value>
+  </data>
+  <data name="UserForgetInvalidPhoneNumber" xml:space="preserve">
+    <value>Quên mật khẩu không thành công. Thuê bao của Quý khách đang không hoạt động hoặc không phải là thuê bao của Viettel</value>
+  </data>
+  <data name="UserInvalidPhoneNumber" xml:space="preserve">
+    <value>Thuê bao của Quý khách đang không hoạt động hoặc không phải là thuê bao Viettel</value>
+  </data>
+  <data name="OTPGetFail" xml:space="preserve">
+    <value>Lấy OTP không thành công</value>
+  </data>
+  <data name="SiteConfigUploadFilesFail" xml:space="preserve">
+    <value>Tải lên file không thành công</value>
+  </data>
+  <data name="SiteConfigUploadFilesSuccess" xml:space="preserve">
+    <value>Tải lên file thành công</value>
+  </data>
+  <data name="OTPMissingCaptcha" xml:space="preserve">
+    <value>Cần nhập captcha để lấy OTP</value>
+  </data>
+  <data name="DuplicatedEmail" xml:space="preserve">
+    <value>Email đã tồn tại trên hệ thống. Vui lòng nhập email khác !</value>
+  </data>
+  <data name="ProductProviderDeactiveSuccess" xml:space="preserve">
+    <value>Deactive Đối tác thành công</value>
+  </data>
+  <data name="CancelDateInvalid" xml:space="preserve">
+    <value>Ngày hủy không hợp lệ</value>
+  </data>
+  <data name="PromoCodeCreateFail" xml:space="preserve">
+    <value>Thêm mã promo thất bại</value>
+  </data>
+  <data name="PromoCodeDuplicate" xml:space="preserve">
+    <value>Trùng mã promo</value>
+  </data>
+  <data name="PromoCodeEditFail" xml:space="preserve">
+    <value>Sửa mã promo thất bại</value>
+  </data>
+  <data name="PromoCodeGetFail" xml:space="preserve">
+    <value>Lấy mã promo thất bại</value>
+  </data>
+  <data name="PolicyBidailyPayFail" xml:space="preserve">
+    <value>Job tự động thanh toán hợp đồng thất bại</value>
+  </data>
+  <data name="TelesaleActivatePolicyFail" xml:space="preserve">
+    <value>Kích hoạt hợp đồng luồng Telesale thất bại</value>
+  </data>
+  <data name="TelesaleCheckOTPFail" xml:space="preserve">
+    <value>Kiểm tra mã OTP luồng Telesale thất bại</value>
+  </data>
+  <data name="TelesaleCheckPhoneFail" xml:space="preserve">
+    <value>Kiểm tra số điện thoại luồng Telesale thất bại</value>
+  </data>
+  <data name="TelesaleCreateOrderFail" xml:space="preserve">
+    <value>Tạo đơn hàng luồng Telesale thất bại</value>
+  </data>
+  <data name="TelesaleSavePolicyFail" xml:space="preserve">
+    <value>Lưu thông tin hợp đồng luồng Telesale thất bại</value>
+  </data>
+  <data name="TelesaleSendOTPFail" xml:space="preserve">
+    <value>Gửi mã OTP luồng Telesale thất bại</value>
+  </data>
+  <data name="UserUsedPromoCode" xml:space="preserve">
+    <value>Người dùng đã được hưởng khuyến mại</value>
+  </data>
+  <data name="PTISystemError" xml:space="preserve">
+    <value>Lỗi hệ thống, vui lòng thử lại sau.</value>
+  </data>
+  <data name="TransactionOverCSV" xml:space="preserve">
+    <value>Không thể xuất với số bản ghi lớn hơn 50000. Vui lòng sử dụng bộ lọc để giảm số lượng bản ghi</value>
+  </data>
+  <data name="PolicyChargeInactiveFail" xml:space="preserve">
+    <value>Thu phí hợp đồng inactive thất bại</value>
+  </data>
+  <data name="PolicyChargeInactiveSuccess" xml:space="preserve">
+    <value>Thu phí hợp đồng inactive thành công</value>
+  </data>
+  <data name="GetPromocodeFail" xml:space="preserve">
+    <value>Có lỗi khi lấy mã khuyễn mãi</value>
+  </data>
+  <data name="DeletePromoCodeFail" xml:space="preserve">
+    <value>Có lỗi khi xoá mã khuyến mại</value>
+  </data>
+  <data name="InsertPromoCodeCycleFail" xml:space="preserve">
+    <value>Có lỗi khi thêm mới chu kỳ mã khuyến mại</value>
+  </data>
+  <data name="InsertPromotionFail" xml:space="preserve">
+    <value>có lỗi khi thêm mới promotion</value>
+  </data>
+  <data name="PromoCodeNotFound" xml:space="preserve">
+    <value>Không tìm thấy mã khuyến mại</value>
+  </data>
+  <data name="PromoCycleNotFound" xml:space="preserve">
+    <value>Không tìm thấy PromoCycle</value>
+  </data>
+  <data name="UpdatePromoCodeFail" xml:space="preserve">
+    <value>Có lỗi khi cập nhật  mã khuyến mại</value>
+  </data>
+  <data name="UpdateStatusPromoCodeFail" xml:space="preserve">
+    <value>Có lỗi khi cập nhật trạng thái mã khuyến mại</value>
+  </data>
+  <data name="ExsitPromotionCode" xml:space="preserve">
+    <value>Đã tồn tại mã CTKM</value>
+  </data>
+  <data name="PolicyRequestPartnerActiveFail" xml:space="preserve">
+    <value>Kích hoạt hợp đồng thất bại</value>
+  </data>
+  <data name="PromoUpdateFail" xml:space="preserve">
+    <value>Có lỗi khi cập nhật Promotion</value>
+  </data>
+  <data name="ExistDatePromotion" xml:space="preserve">
+    <value>Khoảng thời gian khuyến mại của chương trình không được trùng</value>
+  </data>
+  <data name="UserExistPlsLogin" xml:space="preserve">
+    <value>Số điện thoại đã tồn tại tài khoản, vui lòng đăng nhập</value>
+  </data>
+  <data name="ViettelPhoneRequire" xml:space="preserve">
+    <value>Thuê bao của Quý khách đang không hoạt động hoặc không phải là thuê bao Viettel</value>
+  </data>
+  <data name="UpdateUserInfo" xml:space="preserve">
+    <value>Số điện thoại đã có tài khoản, vui lòng đăng nhập và bổ sung thông tin cá nhân</value>
+  </data>
+  <data name="PhoneNumberIsNotWorking" xml:space="preserve">
+    <value>Thuê bao của Quý khách hiện đang không hoạt động. Vui lòng đảm bảo hoạt động 2 chiều và thử lại sau.</value>
+  </data>
+  <data name="UserUpdateSuccess" xml:space="preserve">
+    <value>Cập nhật thông tin người dùng thành công</value>
+  </data>
+  <data name="OTPCheckFailedLimit" xml:space="preserve">
+    <value>OTP đã hết hạn do bạn đã nhập sai quá nhiều lần, vui lòng gửi mã mới</value>
+  </data>
+  <data name="GetListIndemnifyFail" xml:space="preserve">
+    <value>Có lỗi khi lấy danh sách yêu cầu bồi thường, vui lòng thử lai sau</value>
+  </data>
+  <data name="CreateIndemnifyFail" xml:space="preserve">
+    <value>Xảy ra lỗi khi tạo yêu cầu bồi thường, vui lòng thử lại sau</value>
+  </data>
+  <data name="PasswordNotStrong" xml:space="preserve">
+    <value>Vui lòng không chọn mật khẩu quá đơn giản</value>
+  </data>
+  <data name="GenderInvalid" xml:space="preserve">
+    <value>Giới tính không hợp lệ</value>
+  </data>
+</root>

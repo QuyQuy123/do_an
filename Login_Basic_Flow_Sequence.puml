@@ -1,0 +1,97 @@
+@startuml Login_Basic_Flow_Sequence_Diagram
+!theme plain
+skinparam sequenceArrowThickness 2
+skinparam roundcorner 20
+skinparam maxmessagesize 60
+skinparam sequenceParticipant underline
+
+title Login Basic Flow - Sequence Diagram
+
+actor "User" as user
+boundary "Login UI" as loginUI
+control "AuthenticationController" as authController
+service "UserService" as userService
+entity "UserRepository" as userRepo
+entity "RefreshTokenRepository" as refreshTokenRepo
+entity "UserManager" as userManager
+
+== Giai đoạn 1: User nhập thông tin đăng nhập ==
+
+user -> loginUI: 1. Nhấp vào "Login"
+activate loginUI
+loginUI -> user: 2. Hiển thị form đăng nhập
+deactivate loginUI
+
+user -> loginUI: 3. Nhập UserName và Password
+activate loginUI
+loginUI -> authController: 4. authenticate(apiLoginModel)
+activate authController
+
+== Giai đoạn 2: Xác thực thông tin đăng nhập ==
+
+authController -> userService: 5. AuthenticateAsync(apiLoginModel, ipAddress, httpContext)
+activate userService
+
+userService -> userManager: 6. GetUserByName(userName)
+activate userManager
+userManager -> userRepo: 7. Get(x => x.UserName == userName && !x.IsDeleted)
+activate userRepo
+userRepo --> userManager: 8. user
+deactivate userRepo
+userManager --> userService: 9. user
+deactivate userManager
+
+userService -> userService: 10. Kiểm tra user != null\n&& !user.IsCancelled\n&& !user.IsDeleted\n&& user.Active
+
+userService -> userManager: 11. CheckPasswordAsync(user, password)
+activate userManager
+userManager --> userService: 12. passwordValid (true)
+deactivate userManager
+
+== Giai đoạn 3: Tạo JWT Token ==
+
+userService -> userManager: 13. GenerateJWToken(user, null)
+activate userManager
+userManager --> userService: 14. jwtSecurityToken
+deactivate userManager
+
+userService -> userService: 15. Tạo AuthenticationResponse\n(JWToken, FullName, Roles, etc.)
+
+== Giai đoạn 4: Tạo và lưu Refresh Token ==
+
+userService -> refreshTokenRepo: 16. Get(x => x.Expires < DateTime.Now && x.UserId == user.Id)
+activate refreshTokenRepo
+refreshTokenRepo --> userService: 17. refreshToken (null)
+deactivate refreshTokenRepo
+
+userService -> userManager: 18. GenerateRefreshToken()
+activate userManager
+userManager --> userService: 19. newRefreshToken
+deactivate userManager
+
+userService -> refreshTokenRepo: 20. Add(newRefreshToken)
+activate refreshTokenRepo
+refreshTokenRepo --> userService: 21. savedRefreshToken
+deactivate refreshTokenRepo
+
+== Giai đoạn 5: Cập nhật thông tin User ==
+
+userService -> userRepo: 22. Update(user) [LastLogin, LastLoginIpAddress]
+activate userRepo
+userRepo --> userService: 23. updatedUser
+deactivate userRepo
+
+userService -> userService: 24. SaveChange() [Commit transaction]
+
+userService -> authController: 25. Success(authResponse)
+deactivate userService
+
+authController -> loginUI: 26. Success(authResponse)
+deactivate authController
+
+loginUI -> loginUI: 27. Lưu JWToken vào Cookie
+loginUI -> user: 28. Hiển thị "Đăng nhập thành công"\nChuyển hướng đến Dashboard
+deactivate loginUI
+
+@enduml
+

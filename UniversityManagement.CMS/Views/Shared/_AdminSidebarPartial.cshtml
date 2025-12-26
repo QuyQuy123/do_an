@@ -1,0 +1,615 @@
+﻿@using Viettin.CBH.Common;
+@if (User.Identity.IsAuthenticated)
+{
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+
+        <!-- Brand Logo--><a class="brand-link text-center" asp-controller="Admin" asp-action="Index"><span class="brand-text font-weight-light">Bảo hiểm điện tử</span></a>
+        <!-- Sidebar-->
+    <div class="sidebar">
+            <!-- Sidebar user panel (optional)-->
+            <!-- Sidebar Menu-->
+        <nav class="mt-2">
+                @{
+                    var controller = ViewContext.RouteData.Values["controller"].ToString().ToLower();
+                    var action = ViewContext.RouteData.Values["action"].ToString().ToLower();
+                    <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                        @{
+                            var productClass = controller == "product" ? "active" : string.Empty;
+                            var attributeClass = controller == "attribute" ? "active" : string.Empty;
+                            var productproviderClass = controller == "productprovider" ? "active" : string.Empty;
+                            var customerClass = controller == "customer" ? "active" : string.Empty;
+                            var policyClass = controller == "policy" ? "active" : string.Empty;
+                            var servicePackClass = controller == "servicepackorder" ? "active" : string.Empty;
+                            var indemnityrequestClass = controller == "indemnityrequest" ? "active" : string.Empty;
+                            var transactionhistoryClass = controller == "transactionhistory" ? "active" : string.Empty;
+                            var orderClass = controller == "order" ? "active" : string.Empty;
+                            var campaignClass = controller == "campaign" ? "active" : string.Empty;
+                            var ratechargeClass = controller == "ratecharge" ? "active" : string.Empty;
+                            var faqClass = controller == "faq" ? "active" : string.Empty;
+                            var bannerClass = controller == "banner" ? "active" : string.Empty;
+                            var productCategoryClass = controller == "productcategory" ? "active" : string.Empty;
+                            var siteconfigClass = controller == "siteconfig" ? "active" : string.Empty;
+                            var promoClass = controller == "promotion" ? "active" : string.Empty;
+                            var referralClass = controller == "referral" && action == "index" ? "active" : string.Empty;
+                            var refundClass = controller == "refundtransaction" && action == "index" ? "active" : string.Empty;
+                            var requestpaymentClass = controller == "requestpayment" && action == "index" ? "active" : string.Empty;
+                            var shortLink = controller == "shortlinkconfig" ? "active" : string.Empty;
+                            var deepLink = controller == "deeplinkconfig" ? "active" : string.Empty;
+                            var blackList = controller == "blacklistbundle" ? "active" : string.Empty;
+
+
+                            var openClass = string.Empty;
+                            var openClass1 = string.Empty;
+                            var openClass2 = string.Empty;
+                            var openClass3 = string.Empty;
+                            var openClass4 = string.Empty;
+                            var openClass5 = string.Empty;
+
+                            var roleClass = string.Empty;
+                            var userClass = string.Empty;
+
+                            var generalClass = string.Empty;
+                            var generalClass1 = string.Empty;
+                            var generalClass2 = string.Empty;
+                            var generalClass3 = string.Empty;
+                            var generalClass4 = string.Empty;
+                            var generalClass5 = string.Empty;
+
+                            var articlecategoryClass = string.Empty;
+                            var articleClass = string.Empty;
+
+                            var forcontrolClass = string.Empty;
+                            var forcontrolClass1 = string.Empty;
+                            var forcontrolClass2 = string.Empty;
+                            var forcontrolClass3 = string.Empty;
+                            var forcontrolClass4 = string.Empty;
+                            var forcontrolClass5 = string.Empty;
+
+                            var configorderClass = string.Empty;
+                            var configorderClass1 = string.Empty;
+                            var configorderClass2 = string.Empty;
+
+                            var orderBannerClass = string.Empty;
+                            var indexOrderClass = string.Empty;
+
+                            var testClass = string.Empty;
+                            var testClass1 = string.Empty;
+                            var testClass2 = string.Empty;
+
+                            if (controller == "banner")
+                            {
+                                openClass5 = "menu-open";
+                                generalClass5 = "active";
+                                if (action == "configorder")
+                                {
+                                    orderBannerClass = "active";
+                                }
+                                if (action == "index")
+                                {
+                                    indexOrderClass = "active";
+                                }
+                            }
+
+                            if (controller == "role")
+                            {
+                                openClass = "menu-open";
+                                roleClass = "active";
+                                generalClass = "active";
+                            }
+                            if (controller == "user")
+                            {
+                                openClass = "menu-open";
+                                userClass = "active";
+                                generalClass = "active";
+                            }
+                            if (controller == "articlecategory")
+                            {
+                                openClass1 = "menu-open";
+                                articlecategoryClass = "active";
+                                generalClass1 = "active";
+                            }
+                            if (controller == "article")
+                            {
+                                openClass1 = "menu-open";
+                                articleClass = "active";
+                                generalClass1 = "active";
+                            }
+                            if (controller == "forcontrol")
+                            {
+                                openClass2 = "menu-open";
+                                generalClass2 = "active";
+                                if (action == "reportdetailpartner")
+                                {
+                                    forcontrolClass = "active";
+                                }
+                                if (action == "reportcomparepartner")
+                                {
+                                    forcontrolClass1 = "active";
+                                }
+                                if (action == "reportcomparetotalpartner")
+                                {
+                                    forcontrolClass2 = "active";
+                                }
+                                if (action == "reportdetailviettin")
+                                {
+                                    forcontrolClass3 = "active";
+                                }
+                                if (action == "reporttotalviettin")
+                                {
+                                    forcontrolClass4 = "active";
+                                }
+
+                            }
+                            if (controller == "referral" && action == "reportreferralindex")
+                            {
+                                openClass2 = "menu-open";
+                                generalClass2 = "active";
+                                if (action == "reportreferralindex")
+                                {
+                                    forcontrolClass5 = "active";
+                                }
+                            }
+                            if (controller == "configorder")
+                            {
+                                openClass3 = "menu-open";
+                                generalClass3 = "active";
+                                if (action == "hotproductinhome")
+                                {
+                                    configorderClass = "active";
+                                }
+                                if (action == "hotproductincategory")
+                                {
+                                    configorderClass1 = "active";
+                                }
+                                if (action == "configordercategories")
+                                {
+                                    configorderClass2 = "active";
+                                }
+                            }
+                            if (controller == "test")
+                            {
+                                openClass4 = "menu-open";
+                                generalClass4 = "active";
+                                if (action == "autoextend")
+                                {
+                                    testClass = "active";
+                                }
+                                if (action == "cancelpolicy")
+                                {
+                                    testClass1 = "active";
+                                }
+                                if (action == "remindpolicy")
+                                {
+                                    testClass2 = "active";
+                                }
+                            }
+                        }
+                        <!--Add icons to the links using the .nav-icon class
+                        with font-awesome or any other icon font library-->
+                    <li class="nav-item has-treeview menu-open"></li>
+                        @{
+                            if (User.Claims.Any(x => x.Value == PermissionClaims.HangfireClaims.Index))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/bhv-job">
+                                        <!--i.nav-icon.fas.fa-th-->
+                                        <p>Hangfire Dashboard</p>
+                                    </a>
+                                </li>
+                            }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.HealthCheck.Index ))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link" href="/BHV-Health-Check-UI">
+                            //             <!--i.nav-icon.fas.fa-th-->
+                            //             <p>Health check Dashboard</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ProductClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @productClass" asp-action="Index" asp-controller="Product">
+                            //             <!--i.nav-icon.fas.fa-th-->
+                            //             <p>@Viettin.CBH.Models.Resources.Common.Product</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.AttributeClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @attributeClass" asp-controller="Attribute" asp-action="Index">
+                            //             <!--i.nav-icon.fas.fa-th-->
+                            //             <p>@Viettin.CBH.Models.Resources.Common.Attribute</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.PartnerClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @productproviderClass" asp-controller="ProductProvider" asp-action="Index">
+                            //             <p>Đối tác</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.RoleClaims.List))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass">
+                            //         <a class="nav-link @generalClass" asp-controller="Role" asp-action="Index">
+                            //             <!--i.nav-icon.fas.fa-tachometer-alt-->
+                            //             <p>@Viettin.CBH.Models.Resources.Common.RoleClaim<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @roleClass" asp-controller="Role" asp-action="Index">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>@Viettin.CBH.Models.Resources.Common.RoleClaimList</p>
+                            //                 </a>
+                            //             </li>
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.UserClaims.UserManager))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @userClass" asp-controller="User" asp-action="Index">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>@Viettin.CBH.Models.Resources.Common.UserList</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.CustomerClaims.List || x.Value == PermissionClaims.CSKHClaims.Index))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @customerClass" asp-controller="Customer" asp-action="Index">
+                            //             <p>@Viettin.CBH.Models.Resources.Common.Customer</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ContractClaims.List || x.Value == PermissionClaims.CSKHClaims.Index))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @policyClass" asp-controller="Policy" asp-action="Index">
+                            //             <p>Hợp đồng </p>
+                            //         </a>
+                            //     </li>
+                            // }
+
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ServicePackOrderClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @servicePackClass" asp-controller="ServicePackOrder" asp-action="Index">
+                            //             <p>Danh sách KH mua gói DV</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ArticleCategoryClaims.List) || User.Claims.Any(x => x.Value == PermissionClaims.ArticleClaims.List))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass1">
+                            //         <a class="nav-link @generalClass1">
+                            //             <!--i.nav-icon.fas.fa-tachometer-alt-->
+                            //             <p>@Viettin.CBH.Models.Resources.Common.Article<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.ArticleCategoryClaims.List))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @articlecategoryClass" asp-controller="ArticleCategory" asp-action="Index">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>@Viettin.CBH.Models.Resources.Common.ArticleCategoryList</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.ArticleClaims.List))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @articleClass" asp-controller="Article" asp-action="Index">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>@Viettin.CBH.Models.Resources.Common.ArticleList</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.IndemnityIndex))
+                            // {
+                            //     <li class="nav-item has-treeview @(controller == "indemnityrequest"? "menu-open" :"")">
+                            //         <a class="nav-link @(controller == "indemnityrequest"? "active" :"")">
+                            //             <!--i.nav-icon.fas.fa-tachometer-alt-->
+                            //             <p>Bồi thường<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.IndemnityIndex))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @(action == "index" ? "active" : "")" asp-controller="IndemnityRequest" asp-action="Index">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Báo cáo HS YCBT</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.SlowProcessing))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @(action == "slowprocessing" ? "active" : "")" asp-controller="IndemnityRequest" asp-action="SlowProcessing">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Báo cáo HS xử lý chậm</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.IndemnityConfig))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @(action == "configindex" ? "active" : "")" asp-controller="IndemnityRequest" asp-action="ConfigIndex">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Danh sách cấu hình</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //             @if (User.Claims.Any(x => x.Value == PermissionClaims.IndemnityClaims.IndemnityConfig))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @(action == "config" ? "active" : "")" asp-controller="IndemnityRequest" asp-action="Config">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Cấu hình</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ForControlClaims.HistoryTransactionExport))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass2">
+                            //         <a class="nav-link @generalClass2">
+                            //             <!--i.nav-icon.fas.fa-tachometer-alt-->
+                            //             <p>Đối soát<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @forcontrolClass" asp-controller="ForControl" asp-action="ReportDetailPartner">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Báo cáo chi tiết VDS_ Đối tác bảo hiểm</p>
+                            //                 </a>
+                            //             </li>
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @forcontrolClass1" asp-controller="ForControl" asp-action="ReportComparePartner">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Báo cáo chênh lệch VDS_ Đối tác bảo hiểm</p>
+                            //                 </a>
+                            //             </li>
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @forcontrolClass2" asp-controller="ForControl" asp-action="ReportCompareTotalPartner">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Báo cáo tổng hợp VDS_ Đối tác bảo hiểm</p>
+                            //                 </a>
+                            //             </li>
+                            //             @if (User.IsInRole(RoleName.Admin))
+                            //             {
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @forcontrolClass3" asp-controller="ForControl" asp-action="ReportDetailVietTin">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Báo cáo chi tiết VDS_ Việt Tín</p>
+                            //                     </a>
+                            //                 </li>
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @forcontrolClass4" asp-controller="ForControl" asp-action="ReportTotalVietTin">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Báo cáo tổng hợp VDS_ Việt Tín</p>
+                            //                     </a>
+                            //                 </li>
+                            //                 <li class="nav-item">
+                            //                     <a class="nav-link @forcontrolClass5" asp-controller="Referral" asp-action="ReportReferralIndex">
+                            //                         <em class="far fa-circle nav-icon"></em>
+                            //                         <p>Báo cáo phí hoa hồng</p>
+                            //                     </a>
+                            //                 </li>
+                            //             }
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ForControlClaims.HistoryTransactionList|| x.Value == PermissionClaims.CSKHClaims.Index))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @transactionhistoryClass" asp-controller="TransactionHistory" asp-action="Index">
+                            //             <p>Lịch sử giao dịch</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.RefundClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @refundClass" asp-controller="RefundTransaction" asp-action="Index">
+                            //             <p>Quản lý hoàn tiền</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.RequestPaymentClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @requestpaymentClass" asp-controller="RequestPayment" asp-action="Index">
+                            //             <p>Quản lý khởi tạo thanh toán</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.OrderPendingClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @orderClass" asp-controller="Order" asp-action="Index">
+                            //             <p>Đơn Hàng chờ thanh toán</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.RateChargeClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @ratechargeClass" asp-controller="RateCharge" asp-action="Index">
+                            //             <p>@Viettin.CBH.Models.Resources.Common.RateCharge</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.FAQClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @faqClass" asp-controller="FAQ" asp-action="Index">
+                            //             <p>FAQs</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.BannerClaims.List))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass5">
+                            //         <a class="nav-link @generalClass5" asp-controller="Banner" asp-action="Index">
+                            //             <p>Banner<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @indexOrderClass" asp-controller="Banner" asp-action="Index">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Quản lý Banner</p>
+                            //                 </a>
+                            //             </li>
+                            //         </ul>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @orderBannerClass" asp-controller="Banner" asp-action="ConfigOrder">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Sắp xếp Banner</p>
+                            //                 </a>
+                            //             </li>
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ProductOrderClaims.SortHomeProducts))
+
+                            @*<li class="nav-item has-treeview @openClass4">
+                                <a class="nav-link @generalClass4">
+                                <p>Job tự động<em class="right fas fa-angle-left"></em></p>
+                                </a>
+                                <ul class="nav nav-treeview">
+                                <li class="nav-item">
+                                <a class="nav-link @testClass" asp-controller="Test" asp-action="AutoExtend">
+                                <em class="far fa-circle nav-icon"></em>
+                                <p>Tự động gia hạn</p>
+                                </a>
+                                </li>
+                                <li class="nav-item">
+                                <a class="nav-link @testClass1" asp-controller="Test" asp-action="CancelPolicy">
+                                <em class="far fa-circle nav-icon"></em>
+                                <p>Tự động huỷ</p>
+                                </a>
+                                </li>
+                                <li class="nav-item">
+                                <a class="nav-link @testClass2" asp-controller="Test" asp-action="RemindPolicy">
+                                <em class="far fa-circle nav-icon"></em>
+                                <p>Tự động nhắc nợ</p>
+                                </a>
+                                </li>
+                                </ul>
+                                </li>*@
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ProductOrderClaims.SortHomeProducts))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass3">
+                            //         <a class="nav-link @generalClass3">
+                            //             <!--i.nav-icon.fas.fa-tachometer-alt-->
+                            //             <p>@Viettin.CBH.Models.Resources.Common.HotProduct<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                     <a class="nav-link @configorderClass" asp-controller="ConfigOrder" asp-action="HotProductInHome">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>@Viettin.CBH.Models.Resources.Common.HomeHotProduct</p>
+                            //                 </a>
+                            //             </li>
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @configorderClass1" asp-controller="ConfigOrder" asp-action="HotProductInCategory">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>@Viettin.CBH.Models.Resources.Common.CategoryHotProduct</p>
+                            //                 </a>
+                            //             </li>
+                            //             <li class="nav-item">
+                            //                     <a class="nav-link @configorderClass2" asp-controller="ConfigOrder" asp-action="ConfigOrderCategories">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Thứ tự nhóm sản phẩm</p>
+                            //                 </a>
+                            //             </li>
+                            //         </ul>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ProductCategoryClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @productCategoryClass" asp-controller="ProductCategory" asp-action="Index">
+                            //             <p>Danh mục sản phẩm</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.SiteConfigClaims.SiteConfigIndex))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @siteconfigClass" asp-controller="SiteConfig" asp-action="Index">
+                            //             <p>Cấu hình website</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.PromoClaims.Index))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @promoClass" asp-controller="Promotion" asp-action="Index">
+                            //             <p>Khuyến mãi</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ReferralClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @referralClass" asp-controller="Referral" asp-action="Index">
+                            //             <p>Hoa hồng</p>
+                            //         </a>
+                            //     </li>
+                            // }
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.BlackListClaims.List))
+                            // {
+                            //     <li class="nav-item">
+                            //         <a class="nav-link @blackList" asp-controller="BlackListBundle" asp-action="Index">
+                            //             <p>Blacklist</p>
+                            //         </a>
+                            //     </li>
+                            // }
+
+                            // if (User.Claims.Any(x => x.Value == PermissionClaims.ShortLinkClaims.List))
+                            // {
+                            //     <li class="nav-item has-treeview @openClass5">
+                            //         <a class="nav-link @generalClass5" asp-controller="ShortLinkConfig" asp-action="Index">
+                            //             <p>Đường dẫn<em class="right fas fa-angle-left"></em></p>
+                            //         </a>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @shortLink" asp-controller="ShortLinkConfig" asp-action="Index">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>Đường dẫn tắt</p>
+                            //                 </a>
+                            //             </li>
+                            //         </ul>
+                            //         <ul class="nav nav-treeview">
+                            //             <li class="nav-item">
+                            //                 <a class="nav-link @deepLink" asp-controller="DeepLinkConfig" asp-action="Index">
+                            //                     <em class="far fa-circle nav-icon"></em>
+                            //                     <p>DeepLink</p>
+                            //                 </a>
+                            //             </li>
+                            //         </ul>
+                            //     </li>
+                            // }
+                        }
+                    </ul>
+                }
+                }
+            </nav>
+            <!-- /.sidebar-menu-->
+            <!-- /.sidebar-->
+    </div>
+    </aside>
+}
+
